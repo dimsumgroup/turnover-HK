@@ -51,6 +51,7 @@ if [ "$DEVELOPER" = 1 ]; then
   APPNAME="TurnOver Developer"; BUNDLEID="com.turnover.reader.developer"; FEEDURL=""
   echo "build.sh: building TurnOver Developer, to sit beside the published TurnOver (TURNOVER_DEVELOPER=0 builds TurnOver itself)"
 fi
+if [ "$TURNOVER_DISABLE_UPDATES" = 1 ]; then FEEDURL=""; fi
 APP="$BUILD/$APPNAME.app"
 INSTALL="/Applications/$APPNAME.app"
 # Signing asks Apple's time server for a timestamp; with the network down it fails and leaves the app unsigned, and
@@ -228,9 +229,10 @@ cp NOTICE.md "$APP/Contents/Resources/NOTICE.md"
 rm -rf "$APP/Contents/Resources/recipes"
 # TurnOver's own sound set (make-sounds.py writes it; 17 Oct 2026).
 rm -rf "$APP/Contents/Resources/Sounds"; cp -R Resources/Sounds "$APP/Contents/Resources/Sounds"
-# Make the guides from Guides/*.md and Guides/ru/*.md. They are copied into the bundle after make-strings.py.
+# Make the guides from Guides/*.md, Guides/ru/*.md and Guides/zh-Hant/*.md. They are copied into the bundle after make-strings.py.
 python3 make-guides.py --text "Resources/TurnOver Guide.txt"
 python3 make-guides.py --text "Resources/TurnOver Guide ru.txt" --language ru
+python3 make-guides.py --text "Resources/TurnOver Guide zh-Hant.txt" --language zh-Hant
 # The plugin maker's tool and its guide (PLUGIN-GUIDE.md), for people and their AIs (17 Oct 2026), and the plugin
 # format's schemas, for editors and AIs.
 cp "$BIN/turnover-plugin" "$APP/Contents/MacOS/turnover-plugin"
@@ -299,9 +301,10 @@ printf 'APPL????' > "$KEYAPP/Contents/PkgInfo"
 python3 make-strings.py compile "$APP/Contents/Resources" "$SETAPP/Contents/Resources" "$KEYAPP/Contents/Resources" || { echo "STOP: make-strings.py compile failed"; exit 1; }
 # Bundle lookup gives a non-localized resource priority, so keep both guides in language folders.
 # English is the bundle's development language and supplies the guide when the selected language has no copy.
-mkdir -p "$APP/Contents/Resources/en.lproj" "$APP/Contents/Resources/ru.lproj"
+mkdir -p "$APP/Contents/Resources/en.lproj" "$APP/Contents/Resources/ru.lproj" "$APP/Contents/Resources/zh-Hant.lproj"
 cp "Resources/TurnOver Guide.txt" "$APP/Contents/Resources/en.lproj/TurnOver Guide.txt"
 cp "Resources/TurnOver Guide ru.txt" "$APP/Contents/Resources/ru.lproj/TurnOver Guide.txt"
+cp "Resources/TurnOver Guide zh-Hant.txt" "$APP/Contents/Resources/zh-Hant.lproj/TurnOver Guide.txt"
 # TURNOVER_STRIP=1 (for release builds): stripped before it is signed, to keep it small. Swift keeps
 # class names, which its runtime needs. The unstripped programs are
 # kept privately, by their UUID, to read crash reports: atos -o <copy> -l <load address> <addresses>.

@@ -1,12 +1,27 @@
-name: Build and test
+name: Build and Package macOS App
 
 on:
   pull_request:
   push:
     branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      universal:
+        description: "編譯通用二進位檔（Apple Silicon + Intel）"
+        type: boolean
+        default: true
+      create_release:
+        description: "自動建立 GitHub Release 並附上安裝檔"
+        type: boolean
+        default: false
+      release_tag:
+        description: "Release 標籤名稱（留空則自動依版本號產生）"
+        type: string
+        default: ""
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -14,14 +29,76 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
-      - name: Xcode
+
+      - name: Xcode version
         run: xcodebuild -version
+
       - name: Swift version
         run: swift --version
-      - name: Build and run the unit tests (no signing, no install)
-        run: ./build.sh --no-install
+
+      - name: Build, test, and package macOS app
+        id: build
+        run: |
+          chmod +x build.sh build-mac.sh
+          ARGS=(--strip --output "${{ runner.temp }}/dist")
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "${{ inputs.universal }}" = "true" ]; then
+              ARGS+=(--universal)
+            fi
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            ARGS+=(--universal)
+          fi
+          ./build-mac.sh "${ARGS[@]}"
         env:
           TURNOVER_BUILD: ${{ runner.temp }}/turnover-build
           TURNOVER_IDENTITY: "-"
+
       - name: Generated files are up to date
-        run: git diff --exit-code -- Sources/Core/EmbeddedResources.swift "Resources/TurnOver Guide.txt"
+        run: git diff --exit-code -- Sources/Core/EmbeddedResources.swift "Resources/TurnOver Guide.txt" "Resources/TurnOver Guide zh-Hant.txt"
+
+      - name: Upload macOS build artifacts (.dmg, .zip, SHA256SUMS)
+        uses: actions/upload-artifact@v4
+        with:
+          name: TurnOver-macOS-zh-Hant
+          path: ${{ runner.temp }}/dist/*
+          retention-days: 90
+          if-no-files-found: error
+
+      - name: Create GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.create_release == true)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [[ "${{ github.ref }}" == refs/tags/* ]]; then
+            TAG="${{ github.ref_name }}"
+          elif [ -n "${{ inputs.release_tag }}" ]; then
+            TAG="${{ inputs.release_tag }}"
+          else
+            VER=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' Resources/Info.plist)
+            BLD=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' Resources/Info.plist)
+            TAG="v${VER}-build${BLD}-$(date -u +%Y%m%d-%H%M)"
+          fi
+
+          NOTES=$(cat <<'EOF'
+          ## TurnOver 繁體中文版（macOS）
+
+          支援 **Apple Silicon (M 系列)** 與 **Intel** Mac（macOS 14 或以上版本），內建完整繁體中文介面、語音播報與繁體中文使用指南。
+
+          ### 安裝方式
+          1. 下載下方 `.dmg`（或 `.zip`）檔案。
+          2. 開啟 `.dmg`，將 `TurnOver.app` 拖曳至「應用程式 (Applications)」資料夾。
+          3. 由於 GitHub Actions 使用臨時簽署（ad-hoc signing），首次開啟前請在終端機執行一次：
+             ```bash
+             xattr -cr /Applications/TurnOver.app
+             ```
+          4. 開啟 `TurnOver.app`，依照歡迎畫面授予「輔助使用」與「輸入監控」權限即可使用。
+          EOF
+          )
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${{ runner.temp }}/dist/"* --clobber
+          else
+            gh release create "$TAG" "${{ runner.temp }}/dist/"* \
+              --title "TurnOver 繁體中文版 ($TAG)" \
+              --notes "$NOTES"
+          fi

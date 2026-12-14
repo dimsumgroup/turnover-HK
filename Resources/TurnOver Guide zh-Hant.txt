@@ -1,0 +1,2685 @@
+TurnOver：使用指南
+
+如何使用 TURNOVER
+
+TurnOver 是一款為 Mac 打造的螢幕閱讀器：它是 VoiceOver（旁白）之外的另一項選擇，而非 VoiceOver 的附加元件。TurnOver 開啟時，會以自己的語音和你熟悉的按鍵朗讀所有內容，包括密碼欄位與 macOS 的系統提示，此時 VoiceOver 會保持關閉。關閉 TurnOver 後，VoiceOver 就會重新開啟。如果你希望某些應用程式繼續交由 VoiceOver 朗讀，也可以做到：請參閱下方的「將部分應用程式留給 VoiceOver」。
+本頁為快速導覽，每個小節都附有詳細指南的連結。
+
+需要記住的三件事
+
+1. Command Control 逗號是進入 TurnOver 所有功能的入口：按下後，聽到「TurnOver」，再按一個字母。按 M 開啟 TurnOver 選單，S 開啟設定視窗，K 切換鍵盤風格，H 開啟這些指南。按任何其他按鍵則會朗讀完整清單。Command Control M 可一次直接開啟選單。選單內容簡潔：此應用程式、設定、按鍵、工具、說明、支持 TurnOver、結束。所有設定都集中在設定視窗中，各個分區排列在側邊。
+2. Command Control 句號可在任何地方關閉與開啟 TurnOver。關閉時，VoiceOver 會照常朗讀。
+3. 如果 TurnOver 沒有回應，VoiceOver 會在幾秒內自動開啟，而 TurnOver 也會重新啟動。
+
+其餘操作都沿用你原本熟悉的螢幕閱讀器按鍵。請參閱TurnOver 指令層。
+
+將部分應用程式留給 VoiceOver
+
+如果你覺得某些應用程式用 VoiceOver 朗讀效果更好，可以將該應用程式留給 VoiceOver，其餘仍交由 TurnOver 朗讀。在該應用程式中按下 Command Control Shift T：VoiceOver 會接手朗讀，而 TurnOver 會記住你的選擇。再按一次相同的按鍵即可交還給 TurnOver。
+
+第一次按下時會開啟各應用程式專屬閱讀器（設定 > 螢幕閱讀器行為）。交由 VoiceOver 朗讀的應用程式清單位於 TurnOver 選單的「工具」底下。詳情請參閱TurnOver 與 VoiceOver。
+
+選擇你的按鍵
+
+TurnOver 支援三種螢幕閱讀器的按鍵配置。按下 Command Control 逗號，再按 K，重複操作直到聽到你要的風格：
+
+- VoiceOver 按鍵（Mac 風格）。所有按鍵。VO 鍵為同時按下 Control 與 Option（或使用 Caps Lock）；VO 加方向鍵移動，VO 空白鍵點擊，VO Shift 下方向鍵進入項目，VO U 開啟轉輪。
+- NVDA 按鍵（Windows 風格）。所有按鍵。Caps Lock 為 NVDA 鍵；Caps Lock L 朗讀目前行，Caps Lock A 朗讀至結尾，Caps Lock F7 列出連結與標題，在網頁上按 H 與 K 可依標題與連結跳轉。
+- JAWS 按鍵。所有按鍵。採用 JAWS 筆電版配置：Caps Lock U、I 與 O 朗讀行，J、K 與 L 朗讀字詞，Caps Lock Z 切換虛擬游標，Caps Lock F6 與 F7 列出標題與連結清單。
+
+鍵盤風格只會改變你按下的按鍵，不會改變 TurnOver 的功能。鍵盤風格說明三種風格的差異，以及它們如何對應到 Mac 鍵盤。
+
+閱讀
+
+使用方向鍵瀏覽文字、文件、網頁與訊息；全部朗讀會一路朗讀到結尾，並停在你中斷的位置。在網頁或訊息中，單一字母鍵可依標題、連結、按鈕或表單欄位跳轉，按 Return 或空白鍵即可啟用。請參閱閱讀與全部朗讀。
+
+應用程式
+
+TurnOver 可以朗讀每一個應用程式。針對大家最常用的應用程式，它還加入專屬按鍵與閱讀方式：郵件、訊息與 WhatsApp、Word 與 Excel、Safari、音樂、Podcast、行事曆、Pages、Numbers、Keynote、終端機、Steam 等等。各應用程式的專屬按鍵列於按鍵參考頁的末尾，並於應用程式中說明。如果某個應用程式由 VoiceOver 處理得更好，隨時可以按 Command Control Shift T 留給 VoiceOver。
+
+當某個畫面朗讀效果不佳時
+
+- 螢幕辨識（Command Control 逗號，再按 R）會直接從畫面影像讀取視窗內容，適用於未向 Mac 提供任何視窗資訊的應用程式。
+- 外掛程式可以教 TurnOver 認識應用程式：物件名稱、專屬按鍵、該朗讀什麼內容。任何人都能以資料格式撰寫並分享外掛，不需要寫程式。請參閱外掛程式。
+- 將應用程式交給 VoiceOver，按下 Command Control Shift T 即可。
+
+說明與問題回報
+
+- 鍵盤說明：開啟 TurnOver 選單 > 按鍵 > 鍵盤說明：按下任何按鍵都會唸出其功能，而不實際執行。
+- 目前位置的所有快捷鍵：按下 Command Control 逗號，再按斜線，即可在清單中查看目前位置可用的按鍵。
+- 遇到問題：請參閱疑難排解與意見回饋。問題回報會透過 GitHub 進行，讓所有人都能檢視並協助處理。
+- TurnOver 如何處理你的資料：請參閱隱私權與安全性。
+
+TurnOver 是免費且開源的軟體，由開發者在業餘時間製作。原始碼、外掛程式與參與協助的方式都位於 github.com/TurnOver-For-Mac/turnover。
+
+
+快速入門
+
+TurnOver 是一款為 Mac 打造的螢幕閱讀器。它沿用 VoiceOver（旁白）的按鍵，因此你原本熟悉的操作都能直接使用，同時以更簡潔的方式朗讀日常使用的應用程式。支援 macOS 14 或以上版本，並同時相容 Apple 晶片與 Intel 處理器。
+
+安裝
+
+1. 將 TurnOver 移至「應用程式」資料夾並開啟。歡迎訊息會說明它所需的權限。
+2. 前往「系統設定」>「隱私權與安全性」，在輔助使用（在 macOS 27 上稱為「裝置控制與資料取用」）以及輸入監控底下開啟 TurnOver。macOS 會主動詢問第一項權限；若未詢問第二項，TurnOver 會告訴你該設定的位置。
+
+啟動與停止
+
+- Command Control 句號可在任何地方啟動或停止 TurnOver。上升音效代表已開啟，下降音效代表已關閉。TurnOver 開啟時會朗讀所有內容，包括密碼欄位與 macOS 的系統提示，而 VoiceOver 會保持關閉。停止 TurnOver 後，VoiceOver 會重新開啟。
+- Command Control Shift T 可將目前前景應用程式留給 VoiceOver，或交還給 TurnOver，並記住這項選擇。
+- 若要在登入時自動啟動 TurnOver：請開啟 TurnOver 選單 > 設定 > 啟動 > 登入時開啟 TurnOver。
+
+前五分鐘上手
+
+- 按下 Command Control 逗號。TurnOver 會說「TurnOver」：此時按 M 開啟 TurnOver 選單。按上、下方向鍵移動，按右方向鍵或 Return 開啟，按 Escape 關閉。
+- 連按兩次 Command Control 逗號，即可聽取其後可按下的每一個字母。
+- 你可以把原本的 VoiceOver 語音、語速與朗讀詳細程度帶過來：開啟 TurnOver 選單 > 設定 > 複製 VoiceOver 設定，然後選擇「複製」。旁邊的「還原」可恢復先前的設定。
+
+更新
+
+TurnOver 每天會檢查一次更新。有新版本時會語音提示並詢問是否安裝。前往 TurnOver 選單 > 關於與更新 > 更新，即可立即檢查；「新功能」則列出每個版本的變更內容。
+
+
+TURNOVER 指令層
+
+TurnOver 將自身的所有指令集中在一個前導按鍵後面，絕不會搶走你應用程式的快捷鍵：按下 Command Control 逗號，聽到「TurnOver」後，再按下對應的字母。這個指令層在每個應用程式中都有效，包括交由 VoiceOver（旁白）朗讀的應用程式。
+
+指令字母表
+
+  字母: 功能
+  M: TurnOver 選單
+  S: 設定視窗：所有設定，各分區排列在側邊
+  T: 切換前景應用程式由 TurnOver 或 VoiceOver 朗讀，並記住選擇（亦可直接按 Command Control Shift T）
+  D: 直通模式：所有按鍵直接傳送給前景應用程式，TurnOver 與 VoiceOver 在該處皆不發聲，適用於自帶語音的遊戲或應用程式。Command 快捷鍵（Command Tab、Command Q）仍可運作。再按一次 D 即可離開；系統會記住此設定
+  A: 選擇由誰朗讀：TurnOver 僅朗讀支援的應用程式、TurnOver 朗讀所有應用程式，或 VoiceOver 朗讀所有應用程式
+  W: 為目前的前景應用程式申請 TurnOver 支援
+  V: 複製你的 VoiceOver 設定：語音、語速、音調、朗讀詳細程度
+  K: 循環切換鍵盤風格：VoiceOver 按鍵、NVDA 按鍵、JAWS 按鍵
+  J: 「剛才朗讀有誤」：標記這個時間點，供下次意見回饋回報使用
+  H: 本使用指南
+  I: 描述 TurnOver 游標所在的圖片
+  C: 複製 TurnOver 最後朗讀的內容
+  G: 開啟或關閉觸控式軌跡板手勢控制（實驗性功能）
+  R: 螢幕辨識：直接從畫面讀取視窗內容
+  斜線: 列出目前位置可用的所有快捷鍵；按 Return 可執行其中一項
+
+按任何其他按鍵都會重新朗讀一次清單。按 Escape，或三秒內未按任何字母，就會取消。
+
+Command Control 句號
+
+只需按一次即可在任何地方啟動或停止 TurnOver，即使 TurnOver 已無回應也一樣：系統登入時便有一個名為 TurnOver Key 的小型輔助程式在背景監聽這個按鍵。
+
+TurnOver 選單
+
+- 此應用程式：設定目前前景應用程式由誰朗讀，以及該應用程式的專屬指令。支援仍在初期階段的應用程式會標示「實驗性支援」。
+- 設定：語音（包含全部朗讀語音）、鍵盤、點字、文件、網頁、音效與實驗性功能。
+- 應用程式：設定 TurnOver 要朗讀哪些應用程式。
+- 按鍵：所有快捷鍵、鍵盤說明與你的自訂按鍵。
+- 傳送意見回饋、關於與更新、結束。
+
+在選單中，按右方向鍵或 Return 可開啟子選單或變更設定；在數值項目（語速、音量）上按左方向鍵可調低數值。需要重新啟動 TurnOver 才會生效的設定，僅能以 Return 變更。
+
+音效
+
+在設定 > 音效中，「使用哪組音效」可在 VoiceOver 的音效與 TurnOver 自帶音效之間選擇。你也可以加入自己的音效。
+
+一組音效是一個資料夾，裡面為 TurnOver 可播放音效的每個事件各放一個音訊檔案，例如到達邊界、點擊項目、開啟選單或網頁載入完成。不含副檔名的檔案名稱代表對應的事件，例如 `boundary.wav`。支援 wav、aiff、aif、caf、m4a 與 mp3 檔案。
+
+- 開啟音效組資料夾：位於選項旁的按鈕，可顯示位於 Application Support > TurnOver > Sound Sets 的資料夾；若尚未存在則會自動建立。
+- 建立入門音效組：位於選項旁的按鈕，會建立一個名為「My sounds」（之後為「My sounds 2」，依此類推）的新資料夾，內含命名正確的 TurnOver 內建 wav 音效檔，以及一份「Read me.txt」，逐行列出每個事件的檔案名稱與說明。
+- 選擇音效組：Sound Sets 資料夾內的每個子資料夾都會依名稱列於「使用哪組音效」中，排在 VoiceOver 與 TurnOver 音效之後。每次開啟「音效」面板時都會重新讀取清單。
+
+你可以用自己的音訊檔案替換任何檔案，只要保留原檔名即可。刪除某個檔案會改回使用 TurnOver 該事件的內建音效。空白檔案代表該事件靜音。TurnOver 無法播放的檔案會視同缺失。若要分享一組音效，將其資料夾壓縮為 zip 檔即可；收件人解壓縮並放入自己的 Sound Sets 資料夾就能使用。如果已選取的音效組資料夾被移除，系統會改播 TurnOver 的內建音效。
+
+
+閱讀與全部朗讀
+
+網頁與訊息
+
+網頁與電子郵件訊息會以文件方式朗讀。上、下方向鍵逐行移動；Option 加方向鍵逐字詞移動。單一字母鍵可快速跳轉：在 Mac 風格下使用 VoiceOver（旁白）的快速導覽字母（H 標題、L 連結、F 文字欄位、T 表格、1 至 6 依層級跳至標題）；在 Windows 風格下則使用 NVDA 的字母。TurnOver 空白鍵可在閱讀網頁與輸入文字之間切換。按 Enter 可啟用連結或按鈕。
+
+全部朗讀
+
+全部朗讀會從目前位置一路朗讀到結尾：在 Mac 風格下按 VO A，在 Windows 風格下按 Caps Lock A（桌上型鍵盤配置為 Caps Lock 下方向鍵）。朗讀時插入點會同步移動。
+
+- 按下任何按鍵都會停止朗讀，且插入點會停在你剛聽到的字詞上，而非段落開頭。
+- 全部朗讀期間按上、下方向鍵可快速跳讀：往上一行或下一行移動，並從該處繼續朗讀。
+
+全部朗讀語音
+
+全部朗讀可以選用 Mac 本機產生的自然語音，而其他操作（移動、打字、選單）仍維持使用你原本的語音，以確保即時反應。前往 TurnOver 選單 > 設定 > 語音 > 全部朗讀語音：可選擇「與語音相同」或自然語音。自然語音的語速也在同一處調整。
+
+自然語音支援預先生成：播放目前段落的同時，系統已在背景準備後續段落，因此不會出現停頓等待。自然語音目前僅支援英文；其他語言仍會使用你 Mac 上的系統語音。
+
+文件
+
+在 Word、Pages 與文字編輯中，使用方向鍵移動時會即時朗讀。VO Command H 可移至下一個標題（加按 Shift 移至上一個）。在 Pages 中，表格所在行會報讀表格大小；按 VO Shift 下方向鍵可逐儲存格閱讀（方向鍵移動時，每個儲存格都會連同其列或欄標題一起報讀），按 VO Shift 上方向鍵或 Escape 即可退出表格。註解與螢光標示會在所屬行的內容之後報讀。移動至新頁面時，TurnOver 會報讀頁碼。
+
+預覽程式中的 PDF（實驗性功能）
+
+PDF 會像網頁一樣朗讀：跨頁逐行瀏覽，進入每一頁時會報讀「第 2 頁，共 5 頁」，並可用 H 鍵依標題跳轉。預覽程式對 VoiceOver 隱藏的螢光標示、附註與文字方塊，也會在原位置正確朗讀。
+
+
+應用程式
+
+TurnOver 在各個支援的應用程式中所加入的專屬功能。若要將應用程式交給 TurnOver 或交還給 VoiceOver（旁白）：按下 Command Control 逗號，再按 T。
+
+郵件
+
+上、下方向鍵可在郵件清單中移動；Home 與 End 移至第一封與最後一封。郵件內容會以文件方式朗讀。按 Tab 從郵件清單移至郵件內容，按 Shift Tab 移至信箱清單。按 Command Shift D 寄出郵件，TurnOver 會報讀「已傳送」。
+
+訊息與 WhatsApp
+
+鍵盤焦點會保持在訊息輸入框中。按 Shift Tab 移至上方的訊息清單，由最新訊息開始排列；上、下方向鍵移動；快捷選單（VO Shift M）會列出該訊息的操作選項；按 Escape 返回輸入框。Command Control 1 至 9 可在任何位置朗讀最新訊息，1 為最新一則。收到新訊息時會即時朗讀。
+
+音樂、Podcast 與 TV
+
+上、下方向鍵逐區瀏覽頁面內容；左、右方向鍵在各個展示區之間跳轉；Return 播放；空白鍵暫停並報讀播放狀態。在音樂與 Podcast 中，於搜尋欄位按下 Return 會以 Apple 目錄的純清單形式呈現結果，操作方式與 App Store 相同；TV 則會直接朗讀本身的搜尋結果頁面。
+
+App Store
+
+上、下方向鍵可瀏覽每一個應用程式與按鈕；左、右方向鍵在各個展示區之間跳轉。Return 開啟應用程式頁面；空白鍵按下該項目的專屬按鈕（取得、開啟、更新）。按 Command F 搜尋：輸入關鍵字後按 Return，搜尋結果會以 Apple 目錄的純清單顯示，同時焦點仍保留在搜尋欄位中。按上、下方向鍵瀏覽清單，按 Return 開啟項目，按 Escape 離開清單。
+
+Microsoft Word 與 Excel
+
+Word 會在移動時即時朗讀，進入新頁面時報讀頁碼，並支援 VoiceOver 的快捷鍵來跳轉標題、追蹤修訂與拼字錯誤（VO Command H、R、E）。在表格中會連同標題報讀每個儲存格。在 Excel 中，移動時會即時朗讀儲存格。Word 原生的插入點邊界提示會使用 Word 或 macOS 的音效；TurnOver 則保留自身的檢視與表格邊界提示音。
+
+行事曆（實驗性功能）
+
+以日程表方式朗讀，支援日、週與月檢視：左、右方向鍵逐日移動，並報讀當天的行程數量；上、下方向鍵瀏覽當天的行程，先報讀時間；Option 上、下方向鍵逐週移動；Return 開啟行程。按 Command T 移至今天。
+
+Pages、Numbers 與 Keynote（實驗性功能）
+
+- Pages：使用 VO Command H 依標題跳轉，使用 VO Shift 下方向鍵逐儲存格閱讀表格，註解與螢光標示會在原位置朗讀，進入新頁面時報讀頁碼。
+- Numbers：在空白工作表上按方向鍵會直接進入第一個表格；移動時會連同欄或列標題一起報讀儲存格（例如「銷售額，1521」）；VO Command T 與 Shift T 在表格之間切換。
+- Keynote：在投影片之間移動時會朗讀投影片內容，先報讀標題，若顯示演講者備忘錄也會一併朗讀。播放簡報時，每次切換都會朗讀該張投影片（macOS 會詢問一次是否允許 TurnOver 控制 Keynote）。
+
+終端機
+
+新輸出內容會在出現時即時朗讀，不會重複朗讀你剛輸入的字元。使用 TurnOver 上、下方向鍵可檢視先前的輸出行。
+
+Steam
+
+開啟後即可在移動時朗讀 Steam 的 Big Picture 模式：前往設定 > 其他應用程式的語音 > 朗讀 Steam 的 Big Picture，然後點擊該處的「重新啟動 Steam」。此功能預設關閉，因為朗讀它會讓 Steam 在執行期間於你的 Mac 上開啟一個偵錯連接埠，同一台 Mac 上的其他程式也可能使用該連接埠；關閉此選項或解除安裝 TurnOver 就會移除該設定。原生支援語音輸出的遊戲不需開啟此項，即可直接透過 TurnOver 朗讀。
+
+
+鍵盤風格
+
+TurnOver 支援三種螢幕閱讀器的按鍵配置。按下 Command Control 逗號，再按 K，重複操作直到聽到你要的風格；在 TurnOver 選單 > 設定 > 鍵盤，以及設定視窗中也能選擇。鍵盤風格只會改變你按下的按鍵，不會改變 TurnOver 的功能。
+
+VoiceOver 按鍵（Mac 風格）
+
+沿用 VoiceOver（旁白）原本的按鍵，執行與 VoiceOver 相同的功能。VO 鍵為同時按下 Control 與 Option；Caps Lock 也可當作 VO 鍵使用。VO 加方向鍵移動，VO 空白鍵點擊，VO Shift 下方向鍵與上方向鍵進入與退出項目，VO U 開啟轉輪，VO M 移至選單列，VO D 移至 Dock，VO Shift M 開啟快捷選單。VO Command Shift 加方向鍵調整語音設定，VO Command 加方向鍵依轉輪所選項目類型移動。按 Control 暫停朗讀。快速導覽狀態會與 VoiceOver 共用。
+
+所有按鍵：VoiceOver 按鍵。
+
+NVDA 按鍵（Windows 風格）
+
+沿用 NVDA 原本的按鍵，執行與 NVDA 相同的功能。Caps Lock 為 NVDA 鍵（同時按下 Control 與 Option 也可以）：Caps Lock N 開啟 TurnOver 選單，Caps Lock 1 開啟鍵盤說明，Caps Lock L 朗讀目前行，Caps Lock A 全部朗讀，Caps Lock F7 開啟元素清單，Caps Lock 空白鍵切換瀏覽模式開與關。按 Control 停止朗讀。在 NVDA 使用 Alt 鍵的地方，TurnOver 會改用 Mac 的 Command 鍵，其位置相當於 PC 鍵盤上的 Alt 鍵。物件角色會在文字之前報讀，與 NVDA 的習慣一致。
+
+所有按鍵：NVDA 按鍵。
+
+JAWS 按鍵
+
+採用 JAWS 的筆電版配置，並以 Caps Lock 作為 JAWS 鍵。閱讀格網配置如下：Caps Lock U、I 與 O 朗讀上一行、目前行與下一行；J、K 與 L 朗讀字詞；M、逗號與句號朗讀字元；Y、H 與 N 朗讀句子；Control U、I 與 O 朗讀段落。Caps Lock Shift J 與 L 分別朗讀行首至游標處，以及游標處至行尾。Caps Lock Z 切換虛擬游標，Caps Lock F5、F6 與 F7 分別開啟表單欄位、標題與連結清單，Caps Lock 分號切換為 PC 游標，Caps Lock P 切換為 JAWS 游標，Caps Lock 8 與 9 執行滑鼠點擊。全部朗讀期間，左、右方向鍵可回退或前進一個句子，Page Up 與 Page Down 可調整當次全部朗讀的語速。其餘所有按鍵與 NVDA 相同。
+
+所有按鍵：JAWS 按鍵。
+
+在 Mac 鍵盤上
+
+- 閱讀器修飾鍵通常為 Caps Lock。如果鍵盤有 Insert 鍵，你也可以將其設為閱讀器修飾鍵。在桌上型配置下，於數字鍵盤指令模式中，數字鍵盤 0 亦可作為閱讀器修飾鍵。
+- 優先保留 Mac 原生快捷鍵。當 Windows 螢幕閱讀器的按鍵與 Mac 快捷鍵衝突時（例如 Command 逗號開啟各應用程式的設定，Command 句號為取消），閱讀器指令會移至備用按鍵，詳細列表可參閱對應的按鍵參考頁。
+- Windows 的 Control 鍵在應用程式快捷鍵中通常對應 Mac 的 Command 鍵，例如複製、尋找、開新標籤頁。但在螢幕閱讀器的組合鍵中，Control 鍵仍保持為 Control。
+- Home、End、Page Up 與 Page Down 在筆電鍵盤上需以 Fn 加方向鍵按下。F1 至 F12 需搭配 Fn 使用，除非 Mac 已設定將其作為標準功能鍵使用。
+
+關於 VoiceOver 朗讀共存模式應用程式時可用的快捷鍵，請參閱在 VoiceOver 朗讀時使用 NVDA 與 JAWS 按鍵。
+
+在所有風格中皆適用
+
+- TurnOver 指令層（Command Control 逗號）底下的指令不受鍵盤風格影響。
+- 鍵盤說明（TurnOver 選單 > 按鍵）可報讀任何按鍵的功能，而不實際執行。
+- 按下 Command Control 逗號，再按斜線，可列出目前位置可用的所有按鍵。
+- 你的自訂按鍵（TurnOver 選單 > 按鍵 > 我的自訂按鍵）會套用於任何鍵盤風格之上。
+
+
+TURNOVER 與 VOICEOVER
+
+TurnOver 是 Mac 上除了 VoiceOver（旁白）之外的第二款螢幕閱讀器。就像在其他電腦上一樣，同一時間只有一個螢幕閱讀器發聲：TurnOver 開啟時，它會朗讀所有內容，而 VoiceOver 保持關閉；關閉 TurnOver 後，VoiceOver 會重新開啟。你可以自行決定要使用哪一款，以及何時切換。
+
+使用體驗
+
+- Command Control 句號可在任何地方關閉與開啟 TurnOver。TurnOver 啟動時會關閉 VoiceOver，結束時會重新開啟 VoiceOver，讓你絕不會陷入沒有語音的狀況。
+- TurnOver 會自行朗讀密碼欄位與 macOS 的系統提示（密碼輸入、Touch ID、「允許」確認對話框）。你在密碼欄位輸入的內容絕不會被朗讀或記錄：每輸入一個字元只會聽到點擊聲或「星號」，絕不唸出字元本身。詳情請參閱隱私權與安全性。
+- 如果 TurnOver 停止運作或卡住超過幾秒鐘，VoiceOver 會自動開啟，同時 TurnOver 會重新啟動。
+- 不會更動 VoiceOver 的任何資料：其設定、語音與活動都會保持原樣。
+
+將部分應用程式留給 VoiceOver
+
+如果你覺得某個應用程式由 VoiceOver 朗讀比較順手，可以將它留給 VoiceOver，其餘仍由 TurnOver 朗讀。在該應用程式中按下 Command Control Shift T：VoiceOver 會接手該應用程式，且 TurnOver 下次也會記住你的選擇。再按一次相同的按鍵即可交還給 TurnOver。第一次按下時會自動開啟各應用程式專屬閱讀器（位於設定 > 螢幕閱讀器行為，日後也可在此關閉）。
+
+交由 VoiceOver 朗讀的應用程式清單位於 TurnOver 選單的「工具」底下，你也可以從中移除項目。開啟「各應用程式專屬閱讀器」後，你還可以選擇運作模式：除指定的 VoiceOver 應用程式外皆由 TurnOver 朗讀（預設模式）、TurnOver 僅朗讀支援的應用程式，或全部由 VoiceOver 朗讀。
+
+兩者自動切換
+
+設定 > 螢幕閱讀器行為底下的TurnOver 與 VoiceOver 切換預設為開啟。開啟時，當其中一個閱讀器啟動，另一個就會關閉。關閉時，兩者各自獨立開關，互不影響，適合在 Parallels 等虛擬機器中使用 VoiceOver 朗讀的情況。無論設定為何，只要 VoiceOver 處於開啟狀態，TurnOver 都會保持安靜。
+
+CoExist 共存模式（實驗性功能）
+
+CoExist 共存模式是較早期的運作方式，目前保留作為實驗性功能，預設關閉，除非你手動開啟（設定 > 螢幕閱讀器行為 > 實驗性功能）。變更此選項會重新啟動 TurnOver。此模式需要 macOS 14.2 或以上版本；在較舊版本上，TurnOver 會以一般方式運作。
+
+由誰朗讀哪些應用程式
+
+開啟共存模式後，VoiceOver 會持續保持開啟。TurnOver 朗讀指派給它的應用程式，VoiceOver 則朗讀其餘應用程式。在 TurnOver 朗讀的應用程式中，系統會在音訊層級將 VoiceOver 靜音，因此你只會聽到一個語音；在其他應用程式中，VoiceOver 則照常發聲。TurnOver 負責哪些應用程式取決於你選擇的模式（請參閱「將部分應用程式留給 VoiceOver」）。按 Command Control Shift T 可切換目前前景應用程式的閱讀器。
+
+點字
+
+只要共存模式處於開啟狀態，VoiceOver 會在所有應用程式中佔用你的點字顯示器。這段期間 TurnOver 完全不會驅動點字顯示器，因此即使在 TurnOver 朗讀的應用程式中，也不會有 TurnOver 的點字輸出。如果你需要使用 TurnOver 的點字功能，請關閉共存模式並改用上述的切換模式。
+
+提示、密碼與系統對話框
+
+在 TurnOver 朗讀的應用程式中，TurnOver 會朗讀該應用程式本身的提示與密碼欄位，且你在密碼欄位輸入的字元絕不會被朗讀或記錄。在 VoiceOver 朗讀的應用程式中，則由 VoiceOver 朗讀。當 TurnOver 退讓給 VoiceOver 時，它對 macOS 系統提示（密碼、Touch ID、「允許」確認對話框）的監看仍會持續運作，因此遇到這類提示時你可能會同時聽到 TurnOver 與 VoiceOver 發聲，而需要實體按鍵確認的提示也可能需要實際按鍵。如果 macOS 在 VoiceOver 靜音時要求音訊權限，你可能暫時聽不到語音。
+
+TurnOver 選單
+
+在 VoiceOver 朗讀的應用程式中，按下 Command Control 逗號，再按 M，即可開啟 TurnOver 選單。同一個指令層也支援按 S 開啟設定、按 T 切換閱讀器、按 D 切換直通模式，以及按 A 切換朗讀模式；按任何其他按鍵則會朗讀清單。其中部分指令（例如開啟選單）會暫時切換回 TurnOver，完成後再交還給 VoiceOver。在 VoiceOver 朗讀的應用程式中，該應用程式專屬的外掛指令不會出現在清單裡。
+
+在 VoiceOver 朗讀時使用 NVDA 與 JAWS 按鍵
+
+前往設定 > 鍵盤，開啟在 VoiceOver 朗讀時也使用 NVDA 與 JAWS 按鍵。在 NVDA 風格下按閱讀器修飾鍵加 N，或在 JAWS 風格下按閱讀器修飾鍵加 Control Shift J，即可開啟 TurnOver 選單。此時 VoiceOver 仍會繼續在該應用程式中發聲。
+
+- 切換應用程式。Option Tab 可開啟應用程式選擇器。當由 VoiceOver 主導時，可在 VoiceOver 的應用程式選擇器中挑選應用程式。若要使用 Mac 原生的應用程式切換器，按住 Command 並反覆按 Tab 至目標應用程式，再放開 Command。按住 Command 時加按 Shift 可反向切換。
+- 編輯文字。在一般文字編輯器中，Control C 複製、Control X 剪下、Control V 貼上、Control Z 復原，Control A 全選。Control 加左或右方向鍵可逐字詞移動。你慣用的 Command 快捷鍵同樣有效。終端機會保留原有的 Control 按鍵功能。瀏覽器與 Excel 則維持各自的 Home 與 End 鍵行為。
+- 使用 Windows 快捷鍵。左 Option 鍵可當作 Windows 鍵使用。Option 加字母的快捷鍵僅在 TurnOver 確認焦點位於非可編輯項目上時才會生效：Option E 開啟 Finder，Option R 開啟 Spotlight，Option B 移至狀態選單，Option T 移至 Dock。Control Shift Escape 開啟強制結束。Shift F10 與 Application 鍵可開啟快捷選單。
+- 瀏覽網頁。按 H 移至下一個標題，按 K 移至下一個連結，加按 Shift 則反向移動。在文字輸入欄位中，一般字母鍵照常輸入文字。按閱讀器修飾鍵加空白鍵可在瀏覽模式與焦點模式之間切換。當焦點位於文件本身時，按 Escape 可返回瀏覽模式。在 JAWS 風格下，按閱讀器修飾鍵加 Z 也有相同作用。按閱讀器修飾鍵加 Shift 空白鍵可獨立切換單鍵導覽開關。
+- 使用瀏覽器快捷鍵。按 Control L 移至網址列。原本 Windows 移至網址列的 Alt D 快捷鍵已移除。在瀏覽模式中，或當 TurnOver 確認焦點位於瀏覽器的非可編輯控制項時，F6 也可移至網址列，F5 重新載入，Control D 將頁面加入書籤，Control H 開啟瀏覽紀錄。Command D 則維持為瀏覽器原本的書籤快捷鍵。
+- 使用 VoiceOver 選單。當 VoiceOver 選單、轉輪或應用程式選擇器開啟時，請在該選單中使用方向鍵、Return、Escape 與字母鍵操作。VoiceOver 本身的快捷鍵（包括 VO M、VO D 與 VO Shift M）仍然有效。
+- 辨識無法使用的指令。低沉提示音表示該指令目前無法在此處使用。部分搜尋功能會用到 VoiceOver 的 AppleScript 控制設定。舉例來說，當 AppleScript 控制關閉時，指定層級的數字標題搜尋會改為尋找任意層級的標題。需要 TurnOver 自身檢視位置或文件緩衝區的指令，會在 TurnOver 朗讀該應用程式時運作。
+
+在 NVDA 桌上型配置下，NVDA 鍵加上方向鍵可朗讀目前行，NVDA 鍵加下方向鍵可從 VoiceOver 游標處往下朗讀。加上方向鍵同時按 Shift 可聽取已選取的文字。按住 Control 與 NVDA 鍵並搭配方向鍵，可調整 VoiceOver 目前的語音設定或切換其他設定。NVDA 鍵加 End 可報讀應用程式的狀態列。
+
+在 NVDA 桌上型配置下，按數字鍵盤 Clear 可在指令模式與數字輸入之間切換。於指令模式中，7、8、9 用於行瀏覽，4、5、6 用於字詞瀏覽，1、2、3 用於字元瀏覽。若尚未設定 Insert 鍵，可按住數字鍵盤 0 作為閱讀器修飾鍵。JAWS 桌上型數字鍵盤則使用自身的配置。JAWS 鍵加數字鍵盤 7 或 9 可朗讀行首至插入點，或插入點至行尾。在支援的編輯器中，JAWS 鍵加 Shift J 或 Shift L 具有相同功能。快速連按兩次相同指令可逐字拼讀最多 500 個字元，同時編輯器內容與插入點位置保持不變。
+
+在兩種筆電版配置下，數字鍵盤預設皆用於輸入數字。若已將 Insert 設為閱讀器修飾鍵，請按數字鍵盤 Clear，直到聽到「數字鍵盤指令」，即可在本次共存模式工作階段中啟用 NVDA 數字鍵盤配置。再按 Clear 可切回數字輸入。實體鍵盤上同時按下 Control 與 Option 仍會觸發 VoiceOver 本身的指令。
+
+上一個與下一個字元、筆電版語速調整、頁面檢視、滑鼠追蹤、語音靜音與音訊閃避等功能，皆需開啟 VoiceOver 的 AppleScript 控制。
+
+
+疑難排解與意見回饋
+
+TurnOver 停止回應
+
+VoiceOver（旁白）會在幾秒內自動恢復，你的按鍵也能再次正常運作；如果 TurnOver 仍然沒有回應，它會自行重新啟動。在任何地方按下 Command Control 句號 都可以停止或啟動 TurnOver。
+
+完全沒有聲音
+
+如果連 VoiceOver 都沒有聲音，可能是 macOS 的音訊服務停止了。請在「終端機」中執行以下指令，並輸入你的密碼：
+
+    sudo killall coreaudiod
+
+
+或者重新啟動 Mac。然後按下 Command Control 句號 來啟動 TurnOver。
+
+語音輔助強制結束
+
+按下 Command Option Escape 會列出正在執行的應用程式：選擇其中一個，然後可以強制結束、要求它結束或取消。
+
+傳送意見回饋
+
+- 問題發生的當下：按下 Command Control 逗號，再按 J 做個標記，然後你可以繼續工作。
+- 準備好回報時：開啟 TurnOver 選單，選擇「傳送意見回饋」。系統會將報告儲存到你的桌面，並在 GitHub 上開啟 TurnOver 的問題回報表單，當中已自動填入你的版本與 Mac 資訊。請用一句話說明你當時在做什麼以及預期結果，如願意可將報告檔案拖曳進表單中。GitHub 上的報告是公開的：如果畫面上曾出現私密內容，請選擇不含 TurnOver 朗讀內容的報告。
+- 如要協助改善某個應用程式：先切換到該應用程式，然後開啟 TurnOver 選單，選擇「此應用程式」、「協助改進這個應用程式」。選擇「告訴我們出了什麼問題」會在 GitHub 開啟表單，並自動填入該應用程式的建構方式（絕不包含當中的內容）。詳情請參閱協助 TurnOver 閱讀你的應用程式。
+- 你需要免費的 GitHub 帳號才能發佈回報。TurnOver 是一個業餘時間開發的專案：每一份回報都會被閱讀，但回覆可能需要一些時間。
+
+移除 TurnOver
+
+開啟 TurnOver 選單，選擇「關於與更新」、「解除安裝 TurnOver」：你可以選擇只移除應用程式（保留你的設定），或移除所有項目（設定、日誌、權限與登入項目）；選擇全部移除時，系統也會開啟 VoiceOver，並清除舊版 TurnOver 曾寫入 VoiceOver 設定中的任何項目。
+
+
+隱私權與安全性
+
+螢幕閱讀器必須看到你 Mac 上的一切並接收每一個按鍵，因此它會要求 macOS 中權限最高的幾項授權。本頁會說明每項權限的用途、哪些資料絕不會離開你的 Mac，以及你可以如何親自驗證。
+
+所需權限與原因
+
+- 輔助使用：用於讀取應用程式、視窗與控制項，並代你移動與按下它們。所有螢幕閱讀器都需要此權限。
+- 輸入監控：用於監聽 TurnOver 的按鍵（VO 鍵、TurnOver 指令層、快速導覽）。TurnOver 只會檢查按鍵是否屬於其指令；其餘所有按鍵都會直接傳給應用程式。
+- 螢幕錄製：僅在你主動要求使用螢幕辨識及描述圖片時使用。這兩項功能皆在你的 Mac 本機執行。
+- 自動化（每次僅針對單一應用程式詢問一次）：例如在 Keynote 播放簡報時讀取投影片內容。
+- 音訊（CoExist 共存模式，屬實驗性質，除非你手動開啟，否則預設關閉）：用於在 TurnOver 朗讀時讓 VoiceOver（旁白）保持靜音。一個獨立的小型程式 voiceover-quiet 會將 VoiceOver 的聲音靜音並直接捨棄：不會錄製、儲存或傳送任何內容，也不會觸碰任何其他應用程式的聲音。
+
+TurnOver 不會要求「完全取用磁碟」權限。
+
+哪些資料會離開你的 Mac
+
+TurnOver 會自行連線至以下位置：
+
+- 其更新網站，`doll-eye.github.io/turnover-updates`，用於檢查是否有新版本。系統不會傳送任何與你或你的操作相關的資料：僅會擷取該檔案。
+- Apple 公開目錄搜尋，`itunes.apple.com`，當你在 App Store、音樂或 Podcast 中搜尋時使用。你搜尋的字詞與 Mac 地區會傳送至 Apple，這與這些應用程式本身傳送給 Apple 的資料相同；TurnOver 只是將結果以純文字列表朗讀出來。
+- Hugging Face，`huggingface.co`，僅在你第一次選擇自然語音時連線一次：TurnOver 的語音輔助程式會下載該語音模型（約 170 MB）並儲存在你的 Mac 上。系統不會傳送任何你閱讀或輸入的內容；下載完成後，自然語音便不再需要網路連線。
+
+其餘所有功能都在你的 Mac 本機進行：
+
+- 語音合成（包括自然語音）皆在你的 Mac 上產生。
+- 螢幕辨識與圖片描述均使用 Apple 的裝置端辨識與模型。
+- 遊戲語音僅在此部 Mac 本機監聽（不接受來自網路的任何連線），且絕不會在 Apple 應用程式或瀏覽器上朗讀。讀取 Steam 的 Big Picture 模式預設為關閉，直到你手動開啟為止，因為啟用該功能會讓 Steam 在執行期間於此部 Mac 開啟一個除錯連接埠；關閉此功能或解除安裝 TurnOver 後，該設定便會移除。
+
+以下資料僅會在你主動選擇傳送且親眼確認後才送出：
+
+- 傳送意見回饋會在你的桌面儲存一份報告，並在瀏覽器中開啟 GitHub 上的 TurnOver 問題回報表單。報告由你親自撰寫，且僅在你選擇時才會附上檔案；TurnOver 絕不會自行傳送任何內容。GitHub 上的報告皆為公開。
+- 要求為此應用程式調校會在 GitHub 開啟請求表單，並填入該應用程式的建構方式（項目類型與數量，絕不包含當中的內容），供你確認後發佈。
+
+親自檢查
+
+你不必只聽我們一面之詞。只要安裝能顯示所有網路連線的防火牆（例如免費的 LuLu，位於 objective-see.org，或 Little Snitch），並如常使用 TurnOver，你就會看到 TurnOver 只會連線至其更新網站，除此以外不會連線到任何地方。
+
+TurnOver 會保留哪些資料
+
+TurnOver 會在你的 Mac 上保留日誌，位置在「資源庫」檔案夾中的 Application Support、TurnOver、logs。超過 30 天的日誌會自動刪除。
+
+- 日誌會記錄 TurnOver 執行的操作：應用程式、項目類型，以及按鍵觸發的指令。
+- 絕不會記錄你輸入的內容。輸入的按鍵只會記為「a typed key」（一個輸入按鍵），絕不會記錄實際按下的鍵。
+- 不會記錄你閱讀的文字。原本應出現名稱、頁面或訊息的地方，日誌只會記錄其字元數。
+
+日誌是純文字檔，歡迎你隨時打開查閱。
+
+意見回饋報告包含這些日誌。「傳送包含 TurnOver 朗讀內容的報告」也會附上過去 15 分鐘內 TurnOver 朗讀過的文字，這可能包含你當時正在閱讀的電子郵件或網頁內容；「傳送不含 TurnOver 朗讀內容的報告」則不會包含這些內容。無論選擇哪一種，報告都是儲存在你桌面上的檔案：是否附上全由你決定，而由於 GitHub 報告是公開的，若畫面上曾出現任何私密資訊，請選擇不含 TurnOver 朗讀內容的報告。
+
+哪些程式可以與 TurnOver 通訊
+
+TurnOver 自身的輔助程式（包括其設定視窗、Command Control 句號 輔助程式、外掛工具、Windy）會透過 TurnOver 專屬檔案夾中的私密通道與其通訊。在讀取任何資料前，macOS 會先驗證另一端的程式是否由 TurnOver 開發者簽署；任何其他程式都會被拒絕，且拒絕紀錄會寫入日誌。如果你在沒有開發者憑證的情況下自行編譯一份版本，則僅會接受該應用程式內部的程式。如同任何應用程式一樣，TurnOver 的設定檔可能被以你身份執行的其他程式修改；你為某個腳本指派按鍵後，該腳本在首次執行前會先徵求你的同意。
+
+透過 TurnOver 發聲的應用程式
+
+應用程式（例如遊戲）可透過僅限此部 Mac 本機的連接埠，請求 TurnOver 代為朗讀。TurnOver 會自行查核是哪個程式發出請求（依據 Mac 系統本身的紀錄，而非該應用程式自稱的名稱），並在首次連線時以名稱詢問你是否信任該程式。獲你允許的應用程式只會在位於最前景時發聲，且除了要求朗讀外無法進行任何其他操作：不能變更設定，也不能觸發按鍵。你可以在「設定」中的「透過 TurnOver 發聲的應用程式」檢視清單並更改你的決定。
+
+密碼與安全性提示
+
+TurnOver 會自行朗讀密碼欄位與 macOS 系統本身的提示，並保護你輸入的內容不外洩：
+
+- 任何應用程式或網頁中的密碼欄位：TurnOver 會讀出該欄位，而在你輸入時，每個字元只會發出點擊聲或讀出「星號」，絕不會讀出實際字元。當鍵盤焦點位於密碼欄位時，macOS 會阻擋包括 TurnOver 在內的所有其他應用程式接收你的按鍵，只有你正在輸入的那個應用程式看得到。
+- 輸入密碼欄位的內容絕不會被 TurnOver 朗讀或記錄，即使應用程式隱藏了鍵盤位於密碼欄位的事實亦然。
+- macOS 系統自身的提示（管理者密碼、鑰匙圈、Touch ID、「允許」詢問視窗）：當提示出現時，TurnOver 會朗讀內容並將焦點移至其中。macOS 不允許其他程式按下某些系統提示中的按鈕，因此如果 TurnOver 的點擊被系統拒絕，它會請你自行按下空白鍵。
+
+如果你偏好由 VoiceOver 處理這些項目，可以啟用共存模式（屬實驗性質，位於「設定」、「螢幕閱讀器行為」），將密碼欄位與 macOS 提示交給 VoiceOver 處理。詳情請參閱TurnOver 與 VoiceOver。
+
+當我們出錯時
+
+我們會在此處以及「最新消息」中如實說明。
+
+- 2026 年 10 月 18 日：在 Kindle 的 Amazon 登入畫面中，TurnOver 曾在輸入密碼時將密碼大聲朗讀出來，原因是該頁面回報給 TurnOver 的鍵盤位置並非密碼欄位。此問題於當天發現，並已針對所有應用程式修復：無論應用程式回報鍵盤位於何處，輸入密碼欄位的內容絕不會被朗讀或記錄。此情況需要應用程式像 Kindle 登入畫面一樣隱藏鍵盤位置才會觸發；Kindle 支援是當天新增的功能，因此我們確認沒有任何已發佈版本受到影響。
+
+問題與回報
+
+歡迎透過 TurnOver 選單的「傳送意見回饋」，前往 TurnOver 的 GitHub 頁面（github.com/TurnOver-For-Mac/turnover）提問。如果問題可能洩露使用者閱讀或輸入的內容，建議透過該儲存庫的 Security 分頁私下回報。
+
+
+VOICEOVER（旁白）按鍵風格：所有按鍵
+
+本頁由 TurnOver 內建的指令表（`turnover-coretest --keys-reference`，2026 年 11 月 3 日）產生，因此與隨附的版本完全相符。請勿手動編輯。
+
+VoiceOver 按鍵風格（Mac 風格）：採用 VoiceOver 原有的按鍵配置，並執行與 VoiceOver 相同的功能。按鍵中的 TurnOver 指的是 TurnOver 鍵：同時按下 Control 與 Option（即 VO），或按 Caps Lock。未列於此處的 VoiceOver 按鍵，在由 VoiceOver 負責朗讀的地方仍會照常交給 VoiceOver 處理，而在由 TurnOver 負責朗讀的地方則不作特別處理。鍵盤說明（TurnOver 選單中的「按鍵」）會說出任何按鍵的功能而不實際執行；按下 Command Control 逗號，再按斜線，即可列出目前所在位置可用的按鍵。
+
+按下 Command Control 逗號，再按 K 可切換鍵盤風格。位於 Command Control 逗號底下的 TurnOver 專屬指令在所有鍵盤風格中皆相同：請參閱 TurnOver 指令層。
+
+TurnOver
+
+  按鍵: 功能說明
+  Option Command Escape: 強制結束應用程式；列出執行中的應用程式以強制結束其中一個，並附帶確認提示（以語音朗讀 Mac 的「強制結束」視窗）
+
+VoiceOver 按鍵
+
+  按鍵: 功能說明
+  TurnOver 0: 前往熱點 0（VO-0）
+  TurnOver 1: 前往熱點 1（VO-1）
+  TurnOver 2: 前往熱點 2（VO-2）
+  TurnOver 3: 前往熱點 3（VO-3）
+  TurnOver 4: 前往熱點 4（VO-4）
+  TurnOver 5: 前往熱點 5（VO-5）
+  TurnOver 6: 前往熱點 6（VO-6）
+  TurnOver 7: 前往熱點 7（VO-7）
+  TurnOver 8: 前往熱點 8（VO-8）
+  TurnOver 9: 前往熱點 9（VO-9）
+  TurnOver A: 朗讀 VoiceOver 游標的內容：在文字或網頁中從游標位置開始往下朗讀；在其他地方則朗讀該項目的所有內容（VO-A）
+  TurnOver B: 從開頭朗讀至目前位置（VO-B）
+  TurnOver 反斜線: 展開或收合顯示三角形（VO-Backslash）
+  TurnOver 退格鍵: 刪除尺規上的定位停駐點（VO-Backspace）
+  TurnOver C: 在表格中朗讀欄標題（按兩次則從此處往下朗讀整欄）；在其他地方朗讀目前字元（按兩次則以語音字母拼讀）（VO-C、VO-C-C）
+  TurnOver D: 前往 Dock（VO-D）
+  TurnOver End: 在文字中前往文字結尾；在其他地方前往群組中的最後一個項目（VO-End）
+  TurnOver Enter: 在文字欄位中開始或停止選取文字；在其他地方選取列表或選單項目（VO-Return）
+  TurnOver F1: 報讀目前應用程式及其視窗；按兩次開啟應用程式選擇器（VO-F1、VO-F1-F1）
+  TurnOver F10: 拼貼視覺效果（VO-F10）：TurnOver 尚未支援
+  TurnOver F2: 報讀視窗標題；按兩次開啟視窗選擇器（VO-F2、VO-F2-F2）
+  TurnOver F3: 報讀項目描述；在文字中報讀目前字詞與字元；按兩次報讀行數（VO-F3、VO-F3-F3）
+  TurnOver F4: 描述具有鍵盤焦點的項目；按兩次報讀更多詳細資訊（在文字中報讀插入點位置）（VO-F4、VO-F4-F4）
+  TurnOver F5: 報讀滑鼠指標下方的項目；按兩次報讀指標在螢幕上的位置；按三次報讀指標在視窗中的位置（VO-F5）
+  TurnOver F6: 朗讀目前選取的項目（VO-F6）
+  TurnOver F7: 報讀日期與時間；按兩次報讀電池電量；按三次報讀網路狀態（VO-F7、VO-F7-F7、VO-F7-F7-F7）
+  TurnOver F8: 開啟 VoiceOver 工具程式（VO-F8）；TurnOver 自身的設定請按 Command Control 逗號，再按 S
+  TurnOver 重音鍵: 使用方向鍵移動視窗；按 Escape 停止（VO-Grave Accent）
+  TurnOver H: 開啟輔助說明選單；按兩次開啟指令選單（VO-H、VO-H-H）
+  TurnOver Home: 在文字中前往文字開頭；在其他地方前往群組中的第一個項目（VO-Home）
+  TurnOver I: 列出視窗或頁面中的所有項目，輸入文字即可即時篩選；按 Enter 前往該處（VO-I）
+  TurnOver J: 跳至連結項目；例如從郵件列表跳至郵件內容（VO-J）
+  TurnOver K: 鍵盤說明：按下任何按鍵都會報讀其功能（VO-K）
+  TurnOver L: 朗讀目前行（VO-L）
+  TurnOver M: 前往應用程式選單（VO-M）；按兩次前往狀態選單（VO-M-M）
+  TurnOver N: 朗讀近期收到的通知（VO-N）
+  TurnOver 數字鍵盤 Clear: 開啟或關閉數字鍵盤指令器：使用數字鍵盤執行 VoiceOver 指令（VO-Clear）
+  TurnOver O: 開啟通知中心並移至第一則通知；再按一次關閉（VO-O）
+  TurnOver P: 朗讀目前段落（VO-P）
+  TurnOver Q: 開啟或關閉瀏覽模式：單鍵快速導覽（VO-Q）
+  TurnOver R: 朗讀列標題；按兩次從目前位置朗讀至該列結尾（VO-R、VO-R-R）
+  TurnOver S: 朗讀目前句子（VO-S）
+  TurnOver 分號: 鎖定或解鎖 VO 鍵：解鎖前按下的每個按鍵皆視為搭配 VO 鍵（VO-Semicolon）
+  TurnOver 斜線: 為項目加上自訂標籤與其他設定：開啟外掛建立工具（VO-Slash）
+  TurnOver 空白鍵: 啟用 VoiceOver 游標所在的項目（VO-Space）
+  TurnOver T: 朗讀文字屬性（VO-T）
+  TurnOver Tab: 將下一個按鍵原封不動傳送給應用程式（VO-Tab）
+  TurnOver U: 開啟轉輪：標題、連結、表單控制項、地標等……按左、右方向鍵切換類別（VO-U）
+  TurnOver V: 朗讀詳細程度：調整標點符號、項目詳細資訊與提示（VO-V）
+  TurnOver W: 朗讀目前字詞；按兩次逐字拼讀；按三次以語音字母拼讀（VO-W）
+  TurnOver X: 活動：依手動切換或特定應用程式套用的語音、朗讀詳細程度、網頁與點字設定組合（VO-X）
+  TurnOver Z: 重複朗讀上一句內容（VO-Z）
+  TurnOver Command 0: 描述熱點 0（VO-Command-0）
+  TurnOver Command 1: 描述熱點 1（VO-Command-1）
+  TurnOver Command 2: 描述熱點 2（VO-Command-2）
+  TurnOver Command 3: 描述熱點 3（VO-Command-3）
+  TurnOver Command 4: 描述熱點 4（VO-Command-4）
+  TurnOver Command 5: 描述熱點 5（VO-Command-5）
+  TurnOver Command 6: 描述熱點 6（VO-Command-6）
+  TurnOver Command 7: 描述熱點 7（VO-Command-7）
+  TurnOver Command 8: 描述熱點 8（VO-Command-8）
+  TurnOver Command 9: 描述熱點 9（VO-Command-9）
+  TurnOver Command B: 下一個粗體文字（VO-Command-B）
+  TurnOver Command 反斜線: 跳回上層檔案夾（VO-Command-Backslash）
+  TurnOver Command C: 下一個樣式變更（VO-Command-C）
+  TurnOver Command D: 下一個不同類型的項目（VO-Command-D）
+  TurnOver Command E: 下一個拼字錯誤（VO-Command-E）
+  TurnOver Command End: 前往視窗中的最後一個項目（VO-Command-End）
+  TurnOver Command Enter: 加入或移出選取範圍；將該項目加入選取或移出選取，同時保留其他已選取項目（VO-Command-Return）
+  TurnOver Command 等號: 表格分組（VO-Command-Equals）：網頁未向 TurnOver 提供此資訊
+  TurnOver Command Escape: 關閉視窗（VO-Command-Escape）
+  TurnOver Command F: 下一個框架（VO-Command-F）
+  TurnOver Command F10: 字幕面板（VO-Command-F10）：TurnOver 尚未支援
+  TurnOver Command F11: 螢幕上的游標與面板（VO-Command-F11）：TurnOver 尚未支援
+  TurnOver Command F2: 報讀視窗的大小及其在螢幕上的位置（VO-Command-F2）
+  TurnOver Command F3: 報讀項目的大小及其在螢幕上的位置（VO-Command-F3）
+  TurnOver Command F4: 將鍵盤焦點移至 VoiceOver 游標位置（VO-Command-F4）
+  TurnOver Command F5: 將滑鼠指標移至 VoiceOver 游標位置（VO-Command-F5）
+  TurnOver Command F8: 開啟 TurnOver 使用指南，直到教學課程推出為止（VO-Command-F8）
+  TurnOver Command F9: 點字面板（VO-Command-F9）：TurnOver 尚未支援
+  TurnOver Command G: 下一個圖片（VO-Command-G）
+  TurnOver Command 重音鍵: 在可移動的情況下使用方向鍵移動項目；按 Escape 停止（VO-Command-Grave Accent）
+  TurnOver Command H: 下一個標題（VO-Command-H）
+  TurnOver Command Home: 前往視窗中的第一個項目（VO-Command-Home）
+  TurnOver Command I: 下一個斜體文字（VO-Command-I）
+  TurnOver Command J: 下一個表單控制項（VO-Command-J）
+  TurnOver Command K: 下一個顏色變更（VO-Command-K）
+  TurnOver Command L: 下一個連結（VO-Command-L）
+  TurnOver Command M: 下一個同層級標題（VO-Command-M）
+  TurnOver Command O: 下一個字體變更（VO-Command-O）
+  TurnOver Command P: 下一個純文字（VO-Command-P）
+  TurnOver Command Q: 下一個引用區塊（VO-Command-Q）
+  TurnOver Command R: 下一個追蹤修訂（VO-Command-R）
+  TurnOver Command S: 下一個同類型項目（VO-Command-S）
+  TurnOver Command 斜線: 朗讀項目的附加內容（VO-Command-Slash）
+  TurnOver Command 空白鍵: 列出此項目的可用動作以供選擇（VO-Command-Space）
+  TurnOver Command T: 下一個表格（VO-Command-T）
+  TurnOver Command U: 下一個底線文字（VO-Command-U）
+  TurnOver Command V: 下一個已造訪連結（VO-Command-V）
+  TurnOver Command W: 下一個同層級引用區塊（VO-Command-W）
+  TurnOver Command X: 下一個列表（VO-Command-X）
+  TurnOver Command Y: 下一欄（VO-Command-Y）：網頁未向 TurnOver 提供此資訊
+  TurnOver 下方向鍵: 在文字中前往下一行；在其他地方前往下方的項目（VO-Down）
+  TurnOver 左方向鍵: 上一個項目（VO-Left）
+  TurnOver 左方括號: 視窗的上一個區塊（VO-Left Bracket）
+  TurnOver 右方向鍵: 下一個項目（VO-Right）
+  TurnOver 右方括號: 視窗的下一個區塊：側邊欄、工具列、內容區（VO-Right Bracket）
+  TurnOver Shift 0: 設定或移除熱點 0（VO-Shift-0）
+  TurnOver Shift 1: 設定或移除熱點 1（VO-Shift-1）
+  TurnOver Shift 2: 設定或移除熱點 2（VO-Shift-2）
+  TurnOver Shift 3: 設定或移除熱點 3（VO-Shift-3）
+  TurnOver Shift 4: 設定或移除熱點 4（VO-Shift-4）
+  TurnOver Shift 5: 設定或移除熱點 5（VO-Shift-5）
+  TurnOver Shift 6: 設定或移除熱點 6（VO-Shift-6）
+  TurnOver Shift 7: 設定或移除熱點 7（VO-Shift-7）
+  TurnOver Shift 8: 設定或移除熱點 8（VO-Shift-8）
+  TurnOver Shift 9: 設定或移除熱點 9（VO-Shift-9）
+  TurnOver Shift A: 選取 VoiceOver 游標中的所有文字（VO-Shift-A）
+  TurnOver Shift 反斜線: 在網頁上報讀標題、連結、表格等數量；在表格中前往該欄的排序按鈕（VO-Shift-Vertical Line）
+  TurnOver Shift C: 複製上一句朗讀的內容（VO-Shift-C）
+  TurnOver Shift D: 移至桌面（VO-Shift-D）
+  TurnOver Shift End: 在文字中前往畫面可見的最後一個字詞；在其他地方前往群組中的最後一個項目（VO-Shift-End）
+  TurnOver Shift Escape: 退出至視窗最上層（VO-Shift-Escape）
+  TurnOver Shift F: 尋找指令：粗體、標題、連結等……（VO-Shift-F）
+  TurnOver Shift F10: 移動字幕面板（VO-Shift-F10）：TurnOver 尚未支援
+  TurnOver Shift F11: 開啟或關閉螢幕簾幕（VO-Shift-F11）
+  TurnOver Shift F2: 將 VoiceOver 游標所在的視窗移到最前面（VO-Shift-F2）
+  TurnOver Shift F3: 暫時關閉或開啟游標追蹤：焦點移動時 VoiceOver 游標維持原地不動（VO-Shift-F3）
+  TurnOver Shift F4: 將 VoiceOver 游標移至鍵盤焦點位置（VO-Shift-F4）
+  TurnOver Shift F5: 將 VoiceOver 游標移至滑鼠指標下方的項目（VO-Shift-F5）
+  TurnOver Shift F9: 移動點字面板（VO-Shift-F9）：TurnOver 尚未支援
+  TurnOver Shift 重音鍵: 使用方向鍵調整視窗大小；按 Escape 停止（VO-Tilde）
+  TurnOver Shift H: 朗讀項目的輔助說明標籤（VO-Shift-H）
+  TurnOver Shift Home: 在文字中前往畫面可見的第一個字詞；在其他地方前往群組中的第一個項目（VO-Shift-Home）
+  TurnOver Shift J: 跳至輸入法或自動修正面板（VO-Shift-J）
+  TurnOver Shift K: 開啟或關閉 Option 鍵指令器：按右 Option 鍵搭配字母執行指令（VO-Shift-K）
+  TurnOver Shift L: 描述圖片或照片；在其他地方則描述目前視窗的外觀（VO-Shift-L）
+  TurnOver Shift M: 開啟項目的快速鍵選單（VO-Shift-M）
+  TurnOver Shift N: 朗讀項目的提示（VO-Shift-N）
+  TurnOver Shift O: 開啟或關閉控制中心（VO-Shift-O）
+  TurnOver Shift Q: 開啟或關閉方向鍵快速導覽：左、右方向鍵移動 VoiceOver 游標，上、下方向鍵移至上方與下方的項目（VO-Shift-Q；同時按左、右方向鍵）
+  TurnOver Shift S: 捲動 VoiceOver 游標所在的區域：使用方向鍵、Page Up 與 Page Down，或 Shift Page Up／Page Down 捲動至頂端與底端；按 Escape 停止（VO-Shift-S）
+  TurnOver Shift 斜線: 開啟 TurnOver 使用指南（VO-Shift-Slash）
+  TurnOver Shift 空白鍵: 以滑鼠點按項目；按兩次執行點兩下（VO-Shift-Space、VO-Shift-Space-Space）
+  TurnOver Shift T: 朗讀目前的列號與欄號；按兩次朗讀總列數與總欄數（VO-Shift-T、VO-Shift-T-T）
+  TurnOver Shift U: 朗讀連結的網址（VO-Shift-U）
+  TurnOver Shift W: 朗讀視窗中的所有內容（VO-Shift-W）
+  TurnOver Shift X: 開啟熱點選擇器（VO-Shift-X）
+  TurnOver Shift Y: 從畫面辨識視窗中的文字（OCR），可用方向鍵閱讀並按 Return 點擊；按兩次則改為辨識按鈕、欄位與圖示（VO-Shift-Y，TurnOver 專屬功能）
+  TurnOver Shift Z: 將上一句朗讀內容儲存至桌面；將上一句朗讀的文字連同 TurnOver 日誌儲存為桌面檔案（VO-Shift-Z）
+  TurnOver 上方向鍵: 在文字中前往上一行；在其他地方前往上方的項目（VO-Up）
+  TurnOver Command 下方向鍵: 轉輪目前類別的下一個項目（VO-Command-Down）
+  TurnOver Command 左方向鍵: 轉輪的上一個類別（VO-Command-Left）
+  TurnOver Command 左方括號: 前往上一個自訂視窗定點（VO-Command-Left Bracket）
+  TurnOver Command Page Down: 朗讀下一個句子（VO-Command-Page Down）
+  TurnOver Command Page Up: 朗讀上一個句子（VO-Command-Page Up）
+  TurnOver Command 右方向鍵: 轉輪的下一個類別：標題、連結、表單控制項、表格等……（VO-Command-Right）
+  TurnOver Command 右方括號: 前往下一個自訂視窗定點（VO-Command-Right Bracket）
+  TurnOver Command Shift 0: 監看熱點 0 的變更，或停止監看（VO-Command-Shift-0）
+  TurnOver Command Shift 1: 監看熱點 1 的變更，或停止監看（VO-Command-Shift-1）
+  TurnOver Command Shift 2: 監看熱點 2 的變更，或停止監看（VO-Command-Shift-2）
+  TurnOver Command Shift 3: 監看熱點 3 的變更，或停止監看（VO-Command-Shift-3）
+  TurnOver Command Shift 4: 監看熱點 4 的變更，或停止監看（VO-Command-Shift-4）
+  TurnOver Command Shift 5: 監看熱點 5 的變更，或停止監看（VO-Command-Shift-5）
+  TurnOver Command Shift 6: 監看熱點 6 的變更，或停止監看（VO-Command-Shift-6）
+  TurnOver Command Shift 7: 監看熱點 7 的變更，或停止監看（VO-Command-Shift-7）
+  TurnOver Command Shift 8: 監看熱點 8 的變更，或停止監看（VO-Command-Shift-8）
+  TurnOver Command Shift 9: 監看熱點 9 的變更，或停止監看（VO-Command-Shift-9）
+  TurnOver Command Shift B: 上一個粗體文字（VO-Command-Shift-B）
+  TurnOver Command Shift C: 上一個樣式變更（VO-Command-Shift-C）
+  TurnOver Command Shift D: 上一個不同類型的項目（VO-Command-Shift-D）
+  TurnOver Command Shift E: 上一個拼字錯誤（VO-Command-Shift-E）
+  TurnOver Command Shift F: 上一個框架（VO-Command-Shift-F）
+  TurnOver Command Shift G: 上一個圖片（VO-Command-Shift-G）
+  TurnOver Command Shift 重音鍵: 在可調整的情況下使用方向鍵調整項目大小；按 Escape 停止（VO-Command-Tilde）
+  TurnOver Command Shift H: 上一個標題（VO-Command-Shift-H）
+  TurnOver Command Shift I: 上一個斜體文字（VO-Command-Shift-I）
+  TurnOver Command Shift J: 上一個表單控制項（VO-Command-Shift-J）
+  TurnOver Command Shift K: 上一個顏色變更（VO-Command-Shift-K）
+  TurnOver Command Shift L: 上一個連結（VO-Command-Shift-L）
+  TurnOver Command Shift M: 上一個同層級標題（VO-Command-Shift-M）
+  TurnOver Command Shift O: 上一個字體變更（VO-Command-Shift-O）
+  TurnOver Command Shift P: 上一個純文字（VO-Command-Shift-P）
+  TurnOver Command Shift Q: 上一個引用區塊（VO-Command-Shift-Q）
+  TurnOver Command Shift R: 上一個追蹤修訂（VO-Command-Shift-R）
+  TurnOver Command Shift S: 上一個同類型項目（VO-Command-Shift-S）
+  TurnOver Command Shift 空白鍵: 在 VoiceOver 游標處按下滑鼠按鍵；再次按下則在目前游標處放開，完成拖放操作（VO-Command-Shift-Space）
+  TurnOver Command Shift T: 上一個表格（VO-Command-Shift-T）
+  TurnOver Command Shift U: 上一個底線文字（VO-Command-Shift-U）
+  TurnOver Command Shift V: 上一個已造訪連結（VO-Command-Shift-V）
+  TurnOver Command Shift W: 上一個同層級引用區塊（VO-Command-Shift-W）
+  TurnOver Command Shift X: 上一個列表（VO-Command-Shift-X）
+  TurnOver Command Shift Y: 上一欄（VO-Command-Shift-Y）：網頁未向 TurnOver 提供此資訊
+  TurnOver Command 上方向鍵: 轉輪目前類別的上一個項目（VO-Command-Up）
+  TurnOver Shift 下方向鍵: 進入項目內部：移至其第一個子項目（VO-Shift-Down）
+  TurnOver Shift 左方向鍵: 上一個群組，不進入其內部（VO-Shift-Left）
+  TurnOver Shift 左方括號: 上一個熱點（VO-Shift-Left Bracket）
+  TurnOver Shift Page Down: 朗讀下一個段落（VO-Shift-Page Down）
+  TurnOver Shift Page Up: 朗讀上一個段落（VO-Shift-Page Up）
+  TurnOver Shift 右方向鍵: 下一個群組，不進入其內部（VO-Shift-Right）
+  TurnOver Shift 右方括號: 下一個熱點（VO-Shift-Right Bracket）
+  TurnOver Shift 上方向鍵: 離開項目：返回其外層容器（VO-Shift-Up）
+  TurnOver Command Shift 下方向鍵: 調低目前的語音設定（VO-Command-Shift-Down）
+  TurnOver Command Shift 左方向鍵: 上一個語音設定項目（VO-Command-Shift-Left）
+  TurnOver Command Shift 左方括號: 移除此處的自訂視窗定點（VO-Command-Shift-Left Bracket）
+  TurnOver Command Shift 右方向鍵: 下一個語音設定項目：語音、語速、音調、音量、標點符號（VO-Command-Shift-Right）
+  TurnOver Command Shift 右方括號: 將此項目設為你的自訂視窗定點（VO-Command-Shift-Right Bracket）
+  TurnOver Command Shift 上方向鍵: 調高目前的語音設定（VO-Command-Shift-Up）
+
+語音
+
+  按鍵: 功能說明
+  TurnOver Control 下方向鍵: 減慢語速
+  TurnOver Control 上方向鍵: 加快語速
+
+系統
+
+  按鍵: 功能說明
+  TurnOver F12: 報讀目前時間。按兩次報讀日期
+  Control Command M: 開啟 TurnOver 選單：設定、按鍵、工具、輔助說明、結束
+  TurnOver Shift B: 報讀電池電量
+
+選單
+
+  按鍵: 功能說明
+  Control F2: 開啟應用程式選單
+
+物件導覽
+
+  按鍵: 功能說明
+  TurnOver Shift 退格鍵: 將焦點移至此處；將鍵盤焦點移至物件導覽目前所在的項目
+
+文字檢視
+
+  按鍵: 功能說明
+  TurnOver 往前刪除鍵: 報讀插入點位置：若應用程式提供頁碼與行號則一併報讀
+  TurnOver F: 尋找文字：輸入關鍵字後按 Return，游標會停留在相符的位置（VO-F；NVDA+Control+F）
+  TurnOver G: 尋找上一次搜尋的下一個相符項目（VO-G；NVDA+F3）
+  TurnOver 句號: 報讀目前字元。按兩次報讀其名稱
+  TurnOver Control F: 尋找文字：輸入關鍵字後按 Return，游標會停留在相符的位置（VO-F；NVDA+Control+F）
+  TurnOver Control 句號: 報讀目前字詞。按兩次逐字拼讀
+  TurnOver Control S: 報讀目前句子
+  TurnOver Shift G: 尋找上一次搜尋的上一個相符項目（VO-Shift-G；NVDA+Shift+F3）
+  TurnOver Shift P: 朗讀目前段落
+  TurnOver Shift 句號: 報讀目前行。按兩次逐字拼讀
+
+在各應用程式中
+
+以下為各應用程式專屬支援在應用程式層級額外加入的按鍵，僅在該應用程式中生效；上方列出的全域按鍵同樣適用。部分指令僅適用於對應的控制項或視窗。屬於應用程式內部文件的專屬按鍵（例如 Word 的標題、註解與表格，以及網頁快速鍵），請參閱 應用程式說明 與 閱讀與全部朗讀。
+
+App Store
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  退格鍵: 取消下載該應用程式
+  C: 跳至下一個以該字母開頭的項目
+  Command F: 前往搜尋欄位
+  D: 跳至下一個以該字母開頭的項目
+  往前刪除鍵: 取消下載該應用程式
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋並朗讀結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個分類列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 開啟應用程式頁面或按下按鈕
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個分類列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Tab: 上一個區域
+  空白鍵: 操作應用程式按鈕：開啟、取得、更新或重新下載；付費項目需再按一次確認；下載中則報讀目前進度
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+計算機
+
+  按鍵: 功能說明
+  Enter: 計算等於，並朗讀結果
+  Escape: 清除
+  數字鍵盤 Enter: 計算等於，並朗讀結果
+
+行事曆
+
+  按鍵: 功能說明
+  Command T: 返回今天
+  下方向鍵: 當天下一則行程
+  Enter: 儲存行程、朗讀行程並跳至該日期
+  左方向鍵: 前一天
+  Option 下方向鍵: 下星期的同一天
+  Option 上方向鍵: 上星期的同一天
+  右方向鍵: 後一天，並報讀當天有多少則行程
+  Shift Tab: 行程方框的上一個欄位
+  空白鍵: 按下行程方框中的按鈕
+  Tab: 行程方框的下一個欄位
+  上方向鍵: 當天上一則行程
+
+Claude
+
+  按鍵: 功能說明
+  TurnOver Shift R: 朗讀 Claude 的最新回覆
+
+聯絡人
+
+  按鍵: 功能說明
+  Shift Tab: 從聯絡人名片返回列表
+  Tab: 從列表移至聯絡人名片，並以頁面方式閱讀
+
+Discord
+
+  按鍵: 功能說明
+  Command 下方向鍵: 最後一則
+  Command 上方向鍵: 第一則
+  Control Command 1: 朗讀最新一則訊息
+  Control Command 2: 朗讀倒數第 2 則訊息
+  Control Command 3: 朗讀倒數第 3 則訊息
+  Control Command 4: 朗讀倒數第 4 則訊息
+  Control Command 5: 朗讀倒數第 5 則訊息
+  Control Command 6: 朗讀倒數第 6 則訊息
+  Control Command 7: 朗讀倒數第 7 則訊息
+  Control Command 8: 朗讀倒數第 8 則訊息
+  Control Command 9: 朗讀倒數第 9 則訊息
+  下方向鍵: 下一則訊息或對話
+  End: 最後一則
+  Enter: 開啟對話，或啟用訊息中的項目（例如連結、照片）
+  Escape: 返回訊息輸入框
+  Home: 第一則
+  數字鍵盤 Enter: 開啟對話，或啟用訊息中的項目（例如連結、照片）
+  Shift Tab: 返回上一個區塊
+  Tab: 依畫面順序移至下一個區塊：分類區、對話列表、訊息列表、訊息輸入框
+  上方向鍵: 上一則訊息或對話
+
+Excel
+
+  按鍵: 功能說明
+  TurnOver Option C: 報讀儲存格附註；按兩次開啟檢視以逐行閱讀（NVDA+Alt+C）
+
+Finder
+
+  按鍵: 功能說明
+  Command 下方向鍵: 開啟已選取項目（Command 下方向鍵）；若 Finder 忽略此操作，將再次請求開啟檔案夾
+  Command 上方向鍵: 前往上層檔案夾（Command 上方向鍵）；若 Finder 忽略此操作，將再次請求
+  Enter: 開啟已選取項目，如同 Windows 檔案總管（Windows 風格；在 Mac 上為 Command 下方向鍵）
+  F2: 重新命名已選取項目：按 F2（如同 Windows 檔案總管），或按 Shift Return（Windows 風格）
+  數字鍵盤 Enter: 開啟已選取項目，如同 Windows 檔案總管（Windows 風格；在 Mac 上為 Command 下方向鍵）
+  Shift Enter: 重新命名已選取項目：按 F2（如同 Windows 檔案總管），或按 Shift Return（Windows 風格）
+  Shift Tab: 移至側邊欄；在工具列第一個按鈕上按 Shift Tab 會返回側邊欄
+  Tab: 從檔案列表按 Tab 移至側邊欄
+
+無邊記
+
+  按鍵: 功能說明
+  左方向鍵: 左側的白板
+  右方向鍵: 右側的白板
+
+Keynote
+
+  按鍵: 功能說明
+  下方向鍵: 切換至上一張或下一張投影片並朗讀（Keynote 移動時本身不會朗讀）
+  End: 切換至上一張或下一張投影片並朗讀（Keynote 移動時本身不會朗讀）
+  Enter: 播放簡報時：切換至下一張或上一張投影片並朗讀
+  Home: 切換至上一張或下一張投影片並朗讀（Keynote 移動時本身不會朗讀）
+  左方向鍵: 切換至上一張或下一張投影片並朗讀（Keynote 移動時本身不會朗讀）
+  N: 播放簡報時：切換至下一張或上一張投影片並朗讀
+  P: 播放簡報時：切換至下一張或上一張投影片並朗讀
+  Page Down: 切換至上一張或下一張投影片並朗讀（Keynote 移動時本身不會朗讀）
+  Page Up: 切換至上一張或下一張投影片並朗讀（Keynote 移動時本身不會朗讀）
+  右方向鍵: 切換至上一張或下一張投影片並朗讀（Keynote 移動時本身不會朗讀）
+  空白鍵: 播放簡報時：切換至下一張或上一張投影片並朗讀
+  上方向鍵: 切換至上一張或下一張投影片並朗讀（Keynote 移動時本身不會朗讀）
+
+Kindle
+
+  按鍵: 功能說明
+  下方向鍵: 下一行；位於該頁最後一行時翻至下一頁
+  Page Down: 下一頁，從第一行開始朗讀
+  Page Up: 上一頁，從第一行開始朗讀
+  Shift Tab: 從 Kindle 頁面上的欄位移至下一個或上一個控制項
+  Tab: 從 Kindle 頁面上的欄位移至下一個或上一個控制項
+  上方向鍵: 上一行；位於該頁第一行時翻至上一頁的最後一行
+
+郵件
+
+  按鍵: 功能說明
+  Command 單引號: 撰寫郵件時：提高引言層級並報讀
+  Command Shift D: 撰寫郵件時：按 Command Shift D 傳送郵件並報讀
+  Command Shift N: 檢查新郵件並報讀
+  Command Shift U: 將郵件標示為已讀或未讀，並報讀目前狀態
+  Enter: 搜尋時：按 Return 執行搜尋、報讀結果數量並前往結果列表
+  Escape: 閱讀郵件時：返回郵件列表（關閉該郵件的獨立視窗）
+  Option Command 單引號: 撰寫郵件時：降低引言層級並報讀
+  Shift Tab: 從郵件列表移至信箱列表（Shift Tab）
+  Tab: 從信箱列表移至郵件列表（Tab）
+
+地圖
+
+  按鍵: 功能說明
+  Command F: 搜尋地圖；直接打字即輸入至搜尋欄位
+
+訊息
+
+  按鍵: 功能說明
+  Command 下方向鍵: 最後一則
+  Command T: 回應訊息：開啟點按回應（Tapback）列表，按 Return 選擇（Command T）
+  Command 上方向鍵: 第一則
+  Control Command 1: 朗讀最新一則訊息
+  Control Command 2: 朗讀倒數第 2 則訊息
+  Control Command 3: 朗讀倒數第 3 則訊息
+  Control Command 4: 朗讀倒數第 4 則訊息
+  Control Command 5: 朗讀倒數第 5 則訊息
+  Control Command 6: 朗讀倒數第 6 則訊息
+  Control Command 7: 朗讀倒數第 7 則訊息
+  Control Command 8: 朗讀倒數第 8 則訊息
+  Control Command 9: 朗讀倒數第 9 則訊息
+  下方向鍵: 下一則訊息或對話
+  End: 最後一則
+  Enter: 開啟對話，或啟用訊息中的項目（例如連結、照片）
+  Escape: 返回訊息輸入框
+  Home: 第一則
+  數字鍵盤 Enter: 開啟對話，或啟用訊息中的項目（例如連結、照片）
+  Shift Tab: 返回上一個區塊
+  Tab: 依畫面順序移至下一個區塊：分類區、對話列表、訊息列表、訊息輸入框
+  上方向鍵: 上一則訊息或對話
+
+音樂
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  C: 跳至下一個以該字母開頭的項目
+  D: 跳至下一個以該字母開頭的項目
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋並朗讀結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個分類列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 執行搜尋並朗讀結果
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個分類列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Enter: 開啟項目頁面（例如單集詳細資訊）而不直接播放
+  Shift Tab: 上一個區域
+  空白鍵: 播放項目，或切換播放與暫停
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面、播放器
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+備忘錄
+
+  按鍵: 功能說明
+  Control Command 1: 直接前往檔案夾列表
+  Control Command 2: 直接前往備忘錄列表
+  Control Command 3: 直接前往備忘錄內容
+  Shift Tab: 視窗的上一個區塊
+  Tab: 視窗的下一個區塊：檔案夾列表、備忘錄列表、備忘錄內容
+
+Numbers
+
+  按鍵: 功能說明
+  下方向鍵: 進入工作表的第一個表格（Numbers 預設不會以鍵盤選取任何項目）
+  Enter: 進入工作表的第一個表格（Numbers 預設不會以鍵盤選取任何項目）
+  左方向鍵: 進入工作表的第一個表格（Numbers 預設不會以鍵盤選取任何項目）
+  右方向鍵: 進入工作表的第一個表格（Numbers 預設不會以鍵盤選取任何項目）
+  Tab: 進入工作表的第一個表格（Numbers 預設不會以鍵盤選取任何項目）
+  上方向鍵: 進入工作表的第一個表格（Numbers 預設不會以鍵盤選取任何項目）
+
+Pages
+
+  按鍵: 功能說明
+  下方向鍵: 在表格中：往該方向移至下一個儲存格
+  Escape: 離開表格，返回內文（Escape）
+  左方向鍵: 在表格中：往該方向移至下一個儲存格
+  右方向鍵: 在表格中：往該方向移至下一個儲存格
+  上方向鍵: 在表格中：往該方向移至下一個儲存格
+
+照片
+
+  按鍵: 功能說明
+  下方向鍵: 往該方向移至下一張照片並朗讀
+  左方向鍵: 往該方向移至下一張照片並朗讀
+  右方向鍵: 往該方向移至下一張照片並朗讀
+  上方向鍵: 往該方向移至下一張照片並朗讀
+
+Podcast
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  C: 跳至下一個以該字母開頭的項目
+  D: 跳至下一個以該字母開頭的項目
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋並朗讀結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個分類列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 執行搜尋並朗讀結果
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個分類列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Enter: 開啟項目頁面（例如單集詳細資訊）而不直接播放
+  Shift Tab: 上一個區域
+  空白鍵: 播放項目，或切換播放與暫停
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面、播放器
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+提醒事項
+
+  按鍵: 功能說明
+  Shift Tab: 從提醒事項移至列表區
+  Tab: 從列表區移至提醒事項
+
+Safari
+
+  按鍵: 功能說明
+  Command 1: 切換標籤頁並報讀標籤頁標題
+  Command 2: 切換標籤頁並報讀標籤頁標題
+  Command 3: 切換標籤頁並報讀標籤頁標題
+  Command 4: 切換標籤頁並報讀標籤頁標題
+  Command 5: 切換標籤頁並報讀標籤頁標題
+  Command 6: 切換標籤頁並報讀標籤頁標題
+  Command 7: 切換標籤頁並報讀標籤頁標題
+  Command 8: 切換標籤頁並報讀標籤頁標題
+  Command 9: 切換標籤頁並報讀標籤頁標題
+  Command G: 尋找下一個或上一個相符項目並朗讀
+  Command 左方括號: 返回上一頁或前往下一頁
+  Command R: 重新載入頁面並報讀
+  Command 右方括號: 返回上一頁或前往下一頁
+  Command Shift G: 尋找下一個或上一個相符項目並朗讀
+  Command Shift 左方括號: 切換標籤頁並報讀標籤頁標題
+  Command Shift 右方括號: 切換標籤頁並報讀標籤頁標題
+  Control Shift Tab: 切換標籤頁並報讀標籤頁標題
+  Control Tab: 切換標籤頁並報讀標籤頁標題
+  Enter: 在尋找列中：尋找下一個或上一個相符項目並朗讀
+  Shift Enter: 在尋找列中：尋找下一個或上一個相符項目並朗讀
+
+捷徑
+
+  按鍵: 功能說明
+  Escape: 從描述輸入框移出，改為從頂部閱讀檔案夾與捷徑
+
+Siri
+
+  按鍵: 功能說明
+  Shift Tab: 在 Spotlight 中：移至上一個控制項，包含麥克風
+  Tab: 在 Spotlight 中：移至下一個控制項，包含麥克風
+
+系統設定
+
+  按鍵: 功能說明
+  Control Command 1: 移至側邊欄；若無法使用鍵盤焦點則改用檢視游標
+  Control Command 2: 移至設定窗格；若無法使用鍵盤焦點則改用檢視游標
+  Control Command 3: 移至搜尋欄位；若無法使用鍵盤焦點則改用檢視游標
+
+TV
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  C: 跳至下一個以該字母開頭的項目
+  D: 跳至下一個以該字母開頭的項目
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋並朗讀結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個分類列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 執行搜尋並朗讀結果
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個分類列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Enter: 開啟項目頁面（例如單集詳細資訊）而不直接播放
+  Shift Tab: 上一個區域
+  空白鍵: 播放項目，或切換播放與暫停
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面、播放器
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+TurnOver 設定
+
+  按鍵: 功能說明
+  Shift Tab: 上一個控制項
+  Tab: 下一個控制項：先依序經過側邊欄，再依序經過該區段的控制項
+
+WhatsApp
+
+  按鍵: 功能說明
+  Command 下方向鍵: 最後一則
+  Command 上方向鍵: 第一則
+  Control Command 1: 朗讀最新一則訊息
+  Control Command 2: 朗讀倒數第 2 則訊息
+  Control Command 3: 朗讀倒數第 3 則訊息
+  Control Command 4: 朗讀倒數第 4 則訊息
+  Control Command 5: 朗讀倒數第 5 則訊息
+  Control Command 6: 朗讀倒數第 6 則訊息
+  Control Command 7: 朗讀倒數第 7 則訊息
+  Control Command 8: 朗讀倒數第 8 則訊息
+  Control Command 9: 朗讀倒數第 9 則訊息
+  下方向鍵: 下一則訊息或對話
+  End: 最後一則
+  Enter: 開啟對話，或啟用訊息中的項目（例如連結、照片）
+  Escape: 返回訊息輸入框
+  Home: 第一則
+  數字鍵盤 Enter: 開啟對話，或啟用訊息中的項目（例如連結、照片）
+  Shift Tab: 返回上一個區塊
+  Tab: 依畫面順序移至下一個區塊：分類區、對話列表、訊息列表、訊息輸入框
+  上方向鍵: 上一則訊息或對話
+
+Word
+
+  按鍵: 功能說明
+  Escape: 在功能區、側邊欄、狀態列或工具列中：返回文件
+  Shift Tab: 在對話表單中：移至上一個控制項，包含其按鈕
+  Tab: 在對話表單中：移至下一個控制項，包含其按鈕
+
+
+NVDA 按鍵：完整按鍵清單
+
+本頁由 TurnOver 自身的指令表產生（`turnover-coretest --keys-reference`，2026 年 12 月 11 日），因此與隨附的建置版本完全一致。請勿手動編輯。
+
+NVDA 按鍵風格（Windows 風格）：使用 NVDA 原本的按鍵，執行與 NVDA 相同的功能。按鍵中的 TurnOver 代表 NVDA 鍵：Caps Lock，或同時按下 Control 與 Option。NVDA 的 Alt 按位置對應至 Mac 的 Command 鍵。鍵盤說明（TurnOver 選單中的「按鍵」）會說出任何按鍵的功能而不會實際執行；先按 Command Control 逗號，再按斜線，即可列出在目前位置可用的按鍵。
+
+若要切換鍵盤風格，請按 Command Control 逗號，再按 K。在任何風格中，Command Control 逗號底下的 TurnOver 專屬指令皆相同：請參閱 TurnOver 指令層。
+
+當 TurnOver 確認焦點位於不可編輯的項目上時，Option 加字母的 Windows 快捷鍵才會生效。
+
+TurnOver
+
+  按鍵: 功能說明
+  Option Command Escape: 強制結束應用程式；列出執行中的應用程式以強制結束其中一個，並顯示確認提示（語音朗讀 Mac 的強制結束視窗）
+
+NVDA 按鍵
+
+  按鍵: 功能說明
+  TurnOver 6: 開啟或關閉檢閱游標跟隨插入點（NVDA+6）
+  TurnOver 7: 開啟或關閉檢閱游標跟隨焦點（NVDA+7）
+  TurnOver B: 朗讀前景視窗中的所有內容（NVDA+B）
+  TurnOver C: 朗讀剪貼簿中的文字（NVDA+C）
+  TurnOver End: 將檢閱游標移至行尾（NVDA+End）
+  TurnOver F1: 開啟日誌；將導覽物件的詳細資訊寫入日誌並開啟日誌（NVDA+F1）
+  TurnOver F10: 選取從標記起點至檢閱游標的文字；連按兩次則複製該段文字（NVDA+F10）
+  TurnOver F2: 將下一個按鍵原封不動傳送給應用程式（NVDA+F2）
+  TurnOver F5: 重新建立頁面的瀏覽模式檢視（NVDA+F5）
+  TurnOver F9: 將檢閱游標位置標記為要複製文字的起點（NVDA+F9）
+  TurnOver Home: 將檢閱游標移至行首（NVDA+Home）
+  TurnOver K: 朗讀連結指向的目標位址（NVDA+K）
+  TurnOver M: 開啟或關閉滑鼠追蹤；滑鼠指標移動時朗讀指標下方的內容（NVDA+M）
+  TurnOver 句號: 朗讀檢閱游標所在的字元；連按兩次則拼讀該字元（NVDA+句號）
+  TurnOver U: 進度列提示方式：切換音調漸升的嗶聲、語音朗讀百分比、兩者皆有或關閉（NVDA+U）
+  TurnOver V: 在瀏覽模式中開啟或關閉螢幕版面配置：將並排項目顯示於同一行（NVDA+V）
+  TurnOver X: 重複最後朗讀的內容（NVDA+X）
+  TurnOver Command End: 將檢閱游標移至選取範圍結尾（NVDA+Alt+End）
+  TurnOver Command Home: 將檢閱游標移至選取範圍開頭（NVDA+Alt+Home）
+  TurnOver Command J: 減慢點字自動捲動速度（NVDA+Alt+J）
+  TurnOver Command K: 開啟或關閉點字自動捲動（NVDA+Alt+K）
+  TurnOver Command L: 加快點字自動捲動速度（NVDA+Alt+L）
+  TurnOver Command T: 點字模式；在跟隨游標與顯示語音輸出之間切換點字顯示方式（NVDA+Alt+T）
+  TurnOver Control A: 開啟 TurnOver 的「點字」設定（NVDA+Control+A：選取點字顯示器設定）
+  TurnOver Control B: 開啟 TurnOver 的「網頁」設定（NVDA+Control+B：瀏覽模式設定）
+  TurnOver Control C: 儲存設定（NVDA+Control+C）
+  TurnOver Control D: 開啟 TurnOver 的「文件」設定（NVDA+Control+D：文件格式設定）
+  TurnOver Control End: 將檢閱游標移至最底行（NVDA+Control+End）
+  TurnOver Control F1: 應用程式與模組；朗讀應用程式模組，以及應用程式的名稱與版本（NVDA+Control+F1）
+  TurnOver Control F3: 重新載入外掛程式（NVDA+Control+F3）
+  TurnOver Control G: 開啟 TurnOver 的「設定」（NVDA+Control+G：一般設定）
+  TurnOver Control Home: 將檢閱游標移至最頂行（NVDA+Control+Home）
+  TurnOver Control K: 開啟 TurnOver 的「鍵盤」設定（NVDA+Control+K：鍵盤設定）
+  TurnOver Control M: 開啟 TurnOver 的「設定」（NVDA+Control+M：滑鼠設定）
+  TurnOver Control O: 開啟 TurnOver 的「項目詳細資訊」設定（NVDA+Control+O：物件顯示設定）
+  TurnOver Control P: 組態設定檔：手動切換或針對特定應用程式套用的語音、朗讀詳細程度、網頁與點字設定組合（NVDA+Control+P）
+  TurnOver Control 句號: 朗讀檢閱游標所在的詞彙；連按兩次則拼讀該詞彙（NVDA+Control+句號）
+  TurnOver Control R: 還原至上次儲存的設定（NVDA+Control+R）
+  TurnOver Control S: 開啟 TurnOver 的「語音」設定（NVDA+Control+S：選取語音合成器設定）
+  TurnOver Control 空白鍵: 返回頁面；從頁面內部的元素返回瀏覽模式的頁面（NVDA+Control+空白鍵）
+  TurnOver Control T: 循環切換點字跟隨對象：自動、焦點或檢閱游標（NVDA+Control+T）
+  TurnOver Control U: 開啟 TurnOver 的「聲音」設定（NVDA+Control+U：音訊設定）
+  TurnOver Control V: 開啟 TurnOver 的「語音」設定（NVDA+Control+V：語音設定）
+  TurnOver 下方向鍵: 將檢閱游標移至下一行（NVDA+下方向鍵，筆電配置）
+  TurnOver 左方括號: 在指標目前位置按一下滑鼠左鍵（NVDA+左方括號）
+  TurnOver Option End: 將檢閱游標移至選取範圍結尾（NVDA+Alt+End）
+  TurnOver Option Home: 將檢閱游標移至選取範圍開頭（NVDA+Alt+Home）
+  TurnOver Option J: 減慢點字自動捲動速度（NVDA+Alt+J）
+  TurnOver Option K: 開啟或關閉點字自動捲動（NVDA+Alt+K）
+  TurnOver Option L: 加快點字自動捲動速度（NVDA+Alt+L）
+  TurnOver Option T: 點字模式；在跟隨游標與顯示語音輸出之間切換點字顯示方式（NVDA+Alt+T）
+  TurnOver 右方括號: 在指標目前位置按一下滑鼠右鍵（NVDA+右方括號）
+  TurnOver Shift A: 從檢閱游標處朗讀至文字結尾（NVDA+Shift+A）
+  TurnOver Shift D: 音訊閃避：切換不閃避、輸出語音時閃避或始終閃避（NVDA+Shift+D）
+  TurnOver Shift 往前刪除鍵: 項目在螢幕上的位置；朗讀物件導覽所在項目在螢幕上的位置（NVDA+Shift+往前刪除鍵）
+  TurnOver Shift End: 朗讀狀態列，若視窗有狀態列（NVDA+Shift+End）
+  TurnOver Shift F: 朗讀檢閱游標位置的文字格式（NVDA+Shift+F）
+  TurnOver Shift F9: 將檢閱游標移至標記起點（NVDA+Shift+F9）
+  TurnOver Shift M: 將指標移至此項目；將滑鼠指標移至物件導覽所在的項目（NVDA+Shift+M）
+  TurnOver Shift N: 移至指標下方的項目；將物件導覽移至滑鼠指標下方的項目（NVDA+Shift+N）
+  TurnOver Shift 句號: 朗讀檢閱游標所在的整行；連按兩次則拼讀該行（NVDA+Shift+句號）
+  TurnOver Shift 空白鍵: 開啟或關閉單鍵導覽；針對目前頁面開啟或關閉單鍵導覽，讓頁面本身的字母快捷鍵能夠運作（NVDA+Shift+空白鍵）
+  TurnOver Shift Z: 開啟或關閉此應用程式的睡眠模式：TurnOver 不會發聲，所有按鍵皆直接傳送給應用程式（NVDA+Shift+Z）
+  TurnOver 上方向鍵: 將檢閱游標移至上一行（NVDA+上方向鍵，筆電配置）
+  TurnOver Control 左方向鍵: 將檢閱游標移至上一個詞彙（NVDA+Control+左方向鍵）
+  TurnOver Control 左方括號: 按住或放開滑鼠左鍵（NVDA+Control+左方括號）
+  TurnOver Control 右方向鍵: 將檢閱游標移至下一個詞彙（NVDA+Control+右方向鍵）
+  TurnOver Control 右方括號: 按住或放開滑鼠右鍵（NVDA+Control+右方括號）
+  TurnOver Control Shift F1: 標記日誌；再按一次則從標記處複製日誌內容（NVDA+Control+Shift+F1）
+  TurnOver Control Shift 句號: 朗讀目前焦點項目的快捷鍵（NVDA+Control+Shift+句號）
+  TurnOver Shift 左方括號: 移至上一個項目，並自動進出群組（NVDA+Shift+左方括號）
+  TurnOver Shift Page Down: 將檢閱游標移至下一頁（NVDA+Page Down；筆電配置：NVDA+Shift+Page Down）
+  TurnOver Shift Page Up: 將檢閱游標移至上一頁（NVDA+Page Up；筆電配置：NVDA+Shift+Page Up）
+  TurnOver Shift 右方括號: 移至下一個項目，並自動進出群組（NVDA+Shift+右方括號）
+  TurnOver Control Shift 下方向鍵: 調低目前的語音設定值（NVDA+Shift+Control+下方向鍵）
+  TurnOver Control Shift 左方向鍵: 切換至上一個語音設定項目（NVDA+Shift+Control+左方向鍵）
+  TurnOver Control Shift Page Down: 大幅調低目前的語音設定值（NVDA+Shift+Control+Page Down）
+  TurnOver Control Shift Page Up: 大幅調高目前的語音設定值（NVDA+Shift+Control+Page Up）
+  TurnOver Control Shift 右方向鍵: 切換至下一個語音設定項目：語音、語速、音量、標點符號（NVDA+Shift+Control+右方向鍵）
+  TurnOver Control Shift 上方向鍵: 調高目前的語音設定值（NVDA+Shift+Control+上方向鍵）
+
+語音
+
+  按鍵: 功能說明
+  TurnOver 2: 循環切換輸入字元朗讀：關閉、僅在編輯控制項中、一律朗讀
+  TurnOver 3: 循環切換輸入詞彙朗讀：關閉、僅在編輯控制項中、一律朗讀
+  TurnOver 4: 開啟或關閉指令鍵朗讀
+  TurnOver 5: 開啟或關閉動態內容變更朗讀
+  TurnOver P: 循環切換標點符號與符號朗讀等級
+  TurnOver S: 循環切換語音模式：朗讀、嗶聲、關閉、依需求朗讀（NVDA+S）
+  TurnOver Control 下方向鍵: 降低語速
+  TurnOver Control 上方向鍵: 加快語速
+
+系統
+
+  按鍵: 功能說明
+  TurnOver 1: 開啟或關閉輸入說明：每個按鍵都會說出其功能
+  TurnOver F12: 朗讀時間。連按兩次則朗讀日期
+  TurnOver N: 開啟 TurnOver 選單：設定、按鍵、工具、說明、結束
+  TurnOver Q: 結束 TurnOver
+  TurnOver R: 從螢幕辨識視窗中的文字（OCR），以便用方向鍵閱讀並以 Return 點擊。在結果中再按一次會重新辨識。連按兩次則改為辨識其中的按鈕、欄位與圖示
+  TurnOver 斜線: 快捷鍵清單；列出此處可用的快捷鍵，應用程式本身的快捷鍵優先顯示；按 Enter 執行所選項目
+  TurnOver T: 朗讀目前視窗的標題。連按兩次則拼讀標題
+  TurnOver Tab: 朗讀目前焦點所在的物件
+  Control Command M: 開啟 TurnOver 選單：設定、按鍵、工具、說明、結束
+  TurnOver Shift B: 朗讀電池電量
+
+瀏覽模式
+
+  按鍵: 功能說明
+  TurnOver 空白鍵: 在文件中切換瀏覽模式與焦點模式
+
+選單
+
+  按鍵: 功能說明
+  Control F2: 開啟應用程式的選單
+
+物件導覽
+
+  按鍵: 功能說明
+  TurnOver 退格鍵: 將物件導覽帶回目前焦點
+  TurnOver Enter: 啟用物件導覽所在的項目：按下該項目，或將焦點移入其中以便輸入
+  TurnOver 左方向鍵: 移至視窗中的上一個項目
+  TurnOver 右方向鍵: 視窗中的下一個項目；移至視窗中的下一個項目，不論該項目能否取得焦點
+  TurnOver Shift 退格鍵: 將焦點移至此處；將鍵盤焦點移至物件導覽所在的項目
+  TurnOver Shift O: 朗讀物件導覽所在的項目
+  TurnOver Shift 下方向鍵: 進入內部，移至目前項目中的第一個子項目
+  TurnOver Shift 左方向鍵: 移至視窗中的上一個項目
+  TurnOver Shift 右方向鍵: 視窗中的下一個項目；移至視窗中的下一個項目，不論該項目能否取得焦點
+  TurnOver Shift 上方向鍵: 退出外層，移至包含目前項目的上層項目
+
+文字檢閱
+
+  按鍵: 功能說明
+  TurnOver A: 從插入點朗讀至文字結尾
+  TurnOver 往前刪除鍵: 朗讀插入點所在位置：若應用程式提供資訊，會報讀頁碼與行號
+  TurnOver F: 朗讀插入點位置的文字格式（NVDA+F）
+  TurnOver F3: 尋找上次搜尋的下一個符合項目（VO-G；NVDA+F3）
+  TurnOver G: 尋找上次搜尋的下一個符合項目（VO-G；NVDA+F3）
+  TurnOver L: 朗讀目前行。連按兩次則拼讀該行
+  TurnOver W: 朗讀目前詞彙。連按兩次則拼讀該詞彙
+  TurnOver Control F: 尋找文字：輸入文字後按 Return，游標會停留在符合項目上（VO-F；NVDA+Control+F）
+  TurnOver Shift F3: 尋找上次搜尋的上一個符合項目（VO-Shift-G；NVDA+Shift+F3）
+  TurnOver Shift G: 尋找上次搜尋的上一個符合項目（VO-Shift-G；NVDA+Shift+F3）
+  TurnOver Shift L: 朗讀插入點所在位置：若應用程式提供資訊，會報讀頁碼與行號
+  TurnOver Shift P: 朗讀目前段落
+  TurnOver Shift S: 朗讀已選取的文字
+
+Windows 按鍵
+
+  按鍵: 功能說明
+  F10: 開啟應用程式的選單；若已開啟則關閉（Windows：Alt 或 F10）。單按 Command 亦可
+  應用程式鍵: 開啟右鍵選單，效果與 Control+Return 相同（Windows：應用程式鍵、Shift+F10）。單按右 Option 亦可
+  Command F4: 結束應用程式（Windows：Alt+F4）
+  Control Escape: 移至 Dock（Windows：Windows 鍵）。單按左 Option 亦可
+  Control F4: 關閉視窗或標籤頁（Windows：Control+F4）
+  Option A: 開啟或關閉控制中心
+  Option B: 狀態選單；列出選單列右側的狀態選單，TurnOver 本身的項目位於最後（Windows：Windows+B）
+  Option D: 在 Finder 中開啟「桌面」資料夾，可用方向鍵瀏覽其中項目（Windows：Windows+D）
+  Option E: 在 Finder 中開啟個人專屬資料夾
+  Option I: 開啟系統設定
+  Option M: 縮小目前應用程式的所有視窗
+  Option N: 開啟或關閉通知中心
+  Option 句號: 開啟表情符號選擇器
+  Option R: 開啟 Spotlight
+  Option S: 開啟 Spotlight
+  Option T: 移至 Dock（Windows：Windows 鍵）。單按左 Option 亦可
+  Option Tab: 應用程式選擇器；列出所有開啟視窗的應用程式，包括系統提示，方便切換（Windows：Windows+Tab，工作檢視）
+  Shift F10: 開啟右鍵選單，效果與 Control+Return 相同（Windows：應用程式鍵、Shift+F10）。單按右 Option 亦可
+  Control Command 退格鍵: 強制結束，對應工作管理員快捷鍵（Windows：Control+Shift+Escape）
+  Control Command 往前刪除鍵: 強制結束，對應工作管理員快捷鍵（Windows：Control+Shift+Escape）
+  Control Shift Escape: 強制結束，對應工作管理員快捷鍵（Windows：Control+Shift+Escape）
+  Option 下方向鍵: 縮小目前視窗
+  Option Shift S: 開始選取螢幕截圖區域
+
+各應用程式專用按鍵
+
+各應用程式專屬支援在該應用程式層級新增的按鍵，僅在該應用程式中有效；上述通用按鍵同樣適用。部分指令僅適用於相關的控制項或視窗。屬於應用程式內文件專用的按鍵（例如 Word 的標題、註解與表格，或網頁的快速鍵）請參閱 各應用程式支援 與 閱讀與全部朗讀。
+
+App Store
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  退格鍵: 取消下載該應用程式
+  C: 跳至下一個以該字母開頭的項目
+  Command F: 前往搜尋欄位
+  D: 跳至下一個以該字母開頭的項目
+  往前刪除鍵: 取消下載該應用程式
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋，並朗讀搜尋結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個展示列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 開啟該應用程式頁面，或按下按鈕
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個展示列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Tab: 上一個區域
+  空白鍵: 操作應用程式按鈕：打開、取得、更新或重新下載；付費項目需再按一次確認；下載期間會報讀進度
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+計算機
+
+  按鍵: 功能說明
+  Enter: 等於，並朗讀計算結果
+  Escape: 清除
+  數字鍵盤 Enter: 等於，並朗讀計算結果
+
+行事曆
+
+  按鍵: 功能說明
+  Command T: 回到今天
+  下方向鍵: 當天的下一個行程
+  Enter: 儲存行程、朗讀行程並跳至該日期
+  左方向鍵: 前一天
+  Option 下方向鍵: 下星期的同一天
+  Option 上方向鍵: 上星期的同一天
+  右方向鍵: 後一天，並報讀當天有多少個行程
+  Shift Tab: 行程編輯方塊中的上一個欄位
+  空白鍵: 按下行程編輯方塊中的按鈕
+  Tab: 行程編輯方塊中的下一個欄位
+  上方向鍵: 當天的上一個行程
+
+Claude
+
+  按鍵: 功能說明
+  Command 1: 切換至近期或新的 Claude 對話
+  Command 2: 切換至近期或新的 Claude 對話
+  Command 3: 切換至近期或新的 Claude 對話
+  Command 4: 切換至近期或新的 Claude 對話
+  Command 5: 切換至近期或新的 Claude 對話
+  Command 6: 切換至近期或新的 Claude 對話
+  Command 7: 切換至近期或新的 Claude 對話
+  Command 8: 切換至近期或新的 Claude 對話
+  Command 9: 切換至近期或新的 Claude 對話
+  Command N: 切換至近期或新的 Claude 對話
+  下方向鍵: 朗讀所選的 Claude 指令
+  Enter: 選擇 Claude 選單項目
+  數字鍵盤 Enter: 確認刪除 Claude 工作階段
+  空白鍵: 選擇 Claude 選單項目
+  TurnOver Shift R: 朗讀 Claude 最新的回覆
+  TurnOver 空白鍵: 啟用 Claude 中目前焦點所在的選單項目
+  上方向鍵: 朗讀所選的 Claude 指令
+
+Codex
+
+  按鍵: 功能說明
+  Control 1: 切換至指定編號的 Codex 對話
+  Control 2: 切換至指定編號的 Codex 對話
+  Control 3: 切換至指定編號的 Codex 對話
+  Control 4: 切換至指定編號的 Codex 對話
+  Control 5: 切換至指定編號的 Codex 對話
+  Control 6: 切換至指定編號的 Codex 對話
+  Control 7: 切換至指定編號的 Codex 對話
+  Control 8: 切換至指定編號的 Codex 對話
+  Control 9: 切換至指定編號的 Codex 對話
+  TurnOver Shift R: 朗讀最新的 Codex 回覆
+
+聯絡人
+
+  按鍵: 功能說明
+  Shift Tab: 從名片返回聯絡人列表
+  Tab: 從列表移至該聯絡人的名片，以頁面方式朗讀
+
+Discord
+
+  按鍵: 功能說明
+  Command 下方向鍵: 最後一個項目
+  Command 上方向鍵: 第一個項目
+  Control Command 1: 朗讀最新一則訊息
+  Control Command 2: 朗讀倒數第 2 則訊息
+  Control Command 3: 朗讀倒數第 3 則訊息
+  Control Command 4: 朗讀倒數第 4 則訊息
+  Control Command 5: 朗讀倒數第 5 則訊息
+  Control Command 6: 朗讀倒數第 6 則訊息
+  Control Command 7: 朗讀倒數第 7 則訊息
+  Control Command 8: 朗讀倒數第 8 則訊息
+  Control Command 9: 朗讀倒數第 9 則訊息
+  下方向鍵: 下一則訊息或下一個對話
+  End: 最後一個項目
+  Enter: 開啟對話，或啟用該則訊息（例如連結或照片）
+  Escape: 返回訊息輸入框
+  Home: 第一個項目
+  數字鍵盤 Enter: 開啟對話，或啟用該則訊息（例如連結或照片）
+  Shift Tab: 返回上一個區域
+  Tab: 依畫面順序前往下一個區域：分類、對話、訊息、訊息輸入框
+  上方向鍵: 上一則訊息或上一個對話
+
+Finder
+
+  按鍵: 功能說明
+  退格鍵: 前往上一層資料夾（Windows：退格鍵）
+  Command 下方向鍵: 開啟所選項目（Command 下方向鍵）；若 Finder 忽略指令，會重新嘗試開啟資料夾
+  Command 上方向鍵: 前往上一層資料夾（Command 上方向鍵）；若 Finder 忽略指令，會重新嘗試
+  往前刪除鍵: 將所選項目移至垃圾桶（Windows：往前刪除鍵）
+  下方向鍵: 開啟快速查看時，按方向鍵會朗讀選取移動後的檔案
+  Enter: 開啟所選項目，與 Windows 檔案總管相同（Windows 風格；在 Mac 上為 Command 下方向鍵）
+  F2: 重新命名所選項目：使用 F2（與 Windows 檔案總管相同）或 Shift Return（Windows 風格）
+  左方向鍵: 開啟快速查看時，按方向鍵會朗讀選取移動後的檔案
+  數字鍵盤 Enter: 開啟所選項目，與 Windows 檔案總管相同（Windows 風格；在 Mac 上為 Command 下方向鍵）
+  右方向鍵: 開啟快速查看時，按方向鍵會朗讀選取移動後的檔案
+  Shift Enter: 重新命名所選項目：使用 F2（與 Windows 檔案總管相同）或 Shift Return（Windows 風格）
+  Shift Tab: 移至側邊欄；從工具列的第一個按鈕按 Shift Tab 會返回側邊欄
+  Tab: 從檔案列表按 Tab 會移至側邊欄
+  上方向鍵: 開啟快速查看時，按方向鍵會朗讀選取移動後的檔案
+
+無邊記
+
+  按鍵: 功能說明
+  左方向鍵: 左側的白板
+  右方向鍵: 右側的白板
+
+Keynote
+
+  按鍵: 功能說明
+  下方向鍵: 切換至上一張或下一張幻燈片並朗讀（Keynote 切換時本身不會朗讀）
+  End: 切換至上一張或下一張幻燈片並朗讀（Keynote 切換時本身不會朗讀）
+  Enter: 播放簡報時：切換至下一張或上一張幻燈片並朗讀
+  Home: 切換至上一張或下一張幻燈片並朗讀（Keynote 切換時本身不會朗讀）
+  左方向鍵: 切換至上一張或下一張幻燈片並朗讀（Keynote 切換時本身不會朗讀）
+  N: 播放簡報時：切換至下一張或上一張幻燈片並朗讀
+  P: 播放簡報時：切換至下一張或上一張幻燈片並朗讀
+  Page Down: 切換至上一張或下一張幻燈片並朗讀（Keynote 切換時本身不會朗讀）
+  Page Up: 切換至上一張或下一張幻燈片並朗讀（Keynote 切換時本身不會朗讀）
+  右方向鍵: 切換至上一張或下一張幻燈片並朗讀（Keynote 切換時本身不會朗讀）
+  空白鍵: 播放簡報時：切換至下一張或上一張幻燈片並朗讀
+  上方向鍵: 切換至上一張或下一張幻燈片並朗讀（Keynote 切換時本身不會朗讀）
+
+Kindle
+
+  按鍵: 功能說明
+  下方向鍵: 下一行；位於本頁最後一行時，翻至下一頁
+  Page Down: 下一頁，從該頁第一行開始朗讀
+  Page Up: 上一頁，從該頁第一行開始朗讀
+  Shift Tab: 從 Kindle 頁面上的欄位移至下一個或上一個控制項
+  Tab: 從 Kindle 頁面上的欄位移至下一個或上一個控制項
+  上方向鍵: 上一行；位於本頁第一行時，翻至上一頁的最後一行
+
+郵件
+
+  按鍵: 功能說明
+  Command 單引號: 撰寫郵件時：增加引用層級，並朗讀目前層級
+  Command Shift D: 撰寫郵件時：Command Shift D 會傳送郵件並報讀
+  Command Shift N: 檢查新郵件並報讀
+  Command Shift U: 將郵件標示為已讀或未讀，並朗讀狀態
+  下方向鍵: 在郵件列表中：立即朗讀下一封或上一封郵件，無須等待郵件程式回應
+  Enter: 搜尋時：按 Return 執行搜尋、報讀結果數量並移至結果列表
+  Escape: 閱讀郵件時：返回郵件列表（關閉該郵件的獨立視窗）
+  Option Command 單引號: 撰寫郵件時：減少引用層級，並朗讀目前層級
+  Shift Tab: 從郵件列表移至信箱列表（Shift Tab）
+  Tab: 從信箱列表移至郵件列表（Tab）
+  上方向鍵: 在郵件列表中：立即朗讀下一封或上一封郵件，無須等待郵件程式回應
+
+地圖
+
+  按鍵: 功能說明
+  Command F: 搜尋地圖；直接將輸入導向搜尋欄位
+
+訊息
+
+  按鍵: 功能說明
+  Command 下方向鍵: 最後一個項目
+  Command T: 回應訊息：顯示點按回應列表，按 Return 選擇（Command T）
+  Command 上方向鍵: 第一個項目
+  Control Command 1: 朗讀最新一則訊息
+  Control Command 2: 朗讀倒數第 2 則訊息
+  Control Command 3: 朗讀倒數第 3 則訊息
+  Control Command 4: 朗讀倒數第 4 則訊息
+  Control Command 5: 朗讀倒數第 5 則訊息
+  Control Command 6: 朗讀倒數第 6 則訊息
+  Control Command 7: 朗讀倒數第 7 則訊息
+  Control Command 8: 朗讀倒數第 8 則訊息
+  Control Command 9: 朗讀倒數第 9 則訊息
+  下方向鍵: 下一則訊息或下一個對話
+  End: 最後一個項目
+  Enter: 開啟對話，或啟用該則訊息（例如連結或照片）
+  Escape: 返回訊息輸入框
+  Home: 第一個項目
+  數字鍵盤 Enter: 開啟對話，或啟用該則訊息（例如連結或照片）
+  Shift Tab: 返回上一個區域
+  Tab: 依畫面順序前往下一個區域：分類、對話、訊息、訊息輸入框
+  上方向鍵: 上一則訊息或上一個對話
+
+Microsoft Excel
+
+  按鍵: 功能說明
+  TurnOver Command C: 朗讀儲存格的附註；連按兩次則開啟檢視以逐行閱讀（NVDA+Alt+C）
+  TurnOver F7: 元件清單；列出活頁簿的工作表與含有附註的儲存格；按 Enter 前往（NVDA+F7）
+  TurnOver Option C: 朗讀儲存格的附註；連按兩次則開啟檢視以逐行閱讀（NVDA+Alt+C）
+  TurnOver 空白鍵: 儲存格檢閱；以方向鍵朗讀周圍儲存格，包括受保護的儲存格；按 Escape 結束（Excel 中的 NVDA+空白鍵）
+
+Microsoft Word
+
+  按鍵: 功能說明
+  Escape: 在功能區、側邊欄、狀態列或工具列中：返回文件
+  Shift Tab: 在工作表對話框中：移至上一個控制項，包含其按鈕
+  Tab: 在工作表對話框中：移至下一個控制項，包含其按鈕
+  TurnOver 下方向鍵: 在表格中：移至下方儲存格，並將插入點置於開頭（NVDA 表格按鍵；TurnOver 加方向鍵）
+  TurnOver 左方向鍵: 在表格中：移至同一列的上一個儲存格，並將插入點置於開頭（NVDA 表格按鍵；TurnOver 加方向鍵）
+  TurnOver 右方向鍵: 在表格中：移至同一列的下一個儲存格，並將插入點置於開頭（NVDA 表格按鍵；TurnOver 加方向鍵）
+  TurnOver 上方向鍵: 在表格中：移至上方儲存格，並將插入點置於開頭（NVDA 表格按鍵；TurnOver 加方向鍵）
+
+音樂
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  C: 跳至下一個以該字母開頭的項目
+  D: 跳至下一個以該字母開頭的項目
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋，並朗讀搜尋結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個展示列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 執行搜尋，並朗讀搜尋結果
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個展示列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Enter: 開啟項目詳細頁面（例如單集詳情）而不直接播放
+  Shift Tab: 上一個區域
+  空白鍵: 播放項目，或切換播放與暫停
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面、播放器
+  TurnOver Shift N: 朗讀正在播放的內容
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+備忘錄
+
+  按鍵: 功能說明
+  Command 0: 切換備忘錄檢視方式並朗讀目前焦點
+  Command 1: 切換備忘錄檢視方式並朗讀目前焦點
+  Command 2: 切換備忘錄檢視方式並朗讀目前焦點
+  Command 3: 切換備忘錄檢視方式並朗讀目前焦點
+  Control Command 1: 直接移至資料夾
+  Control Command 2: 直接移至備忘錄列表
+  Control Command 3: 直接移至備忘錄內容
+  Shift Tab: 視窗中的上一個區域
+  Tab: 視窗中的下一個區域：資料夾、備忘錄列表、備忘錄內容
+
+Numbers
+
+  按鍵: 功能說明
+  下方向鍵: 進入工作表的第一個表格（Numbers 無法直接以鍵盤選取表格）
+  Enter: 進入工作表的第一個表格（Numbers 無法直接以鍵盤選取表格）
+  左方向鍵: 進入工作表的第一個表格（Numbers 無法直接以鍵盤選取表格）
+  右方向鍵: 進入工作表的第一個表格（Numbers 無法直接以鍵盤選取表格）
+  Tab: 進入工作表的第一個表格（Numbers 無法直接以鍵盤選取表格）
+  上方向鍵: 進入工作表的第一個表格（Numbers 無法直接以鍵盤選取表格）
+
+Pages
+
+  按鍵: 功能說明
+  下方向鍵: 在表格中：移至該方向的下一個儲存格
+  Escape: 退出表格，返回文字內容（Escape）
+  左方向鍵: 在表格中：移至該方向的下一個儲存格
+  右方向鍵: 在表格中：移至該方向的下一個儲存格
+  上方向鍵: 在表格中：移至該方向的下一個儲存格
+
+照片
+
+  按鍵: 功能說明
+  下方向鍵: 移至該方向的下一張照片並朗讀
+  左方向鍵: 移至該方向的下一張照片並朗讀
+  右方向鍵: 移至該方向的下一張照片並朗讀
+  上方向鍵: 移至該方向的下一張照片並朗讀
+
+Podcast
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  C: 跳至下一個以該字母開頭的項目
+  D: 跳至下一個以該字母開頭的項目
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋，並朗讀搜尋結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個展示列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 執行搜尋，並朗讀搜尋結果
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個展示列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Enter: 開啟項目詳細頁面（例如單集詳情）而不直接播放
+  Shift Tab: 上一個區域
+  空白鍵: 播放項目，或切換播放與暫停
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面、播放器
+  TurnOver Shift N: 朗讀正在播放的內容
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+提醒事項
+
+  按鍵: 功能說明
+  Shift Tab: 從提醒事項移至列表清單
+  Tab: 從列表清單移至提醒事項
+
+Safari
+
+  按鍵: 功能說明
+  Command 1: 切換標籤頁並朗讀標籤頁標題
+  Command 2: 切換標籤頁並朗讀標籤頁標題
+  Command 3: 切換標籤頁並朗讀標籤頁標題
+  Command 4: 切換標籤頁並朗讀標籤頁標題
+  Command 5: 切換標籤頁並朗讀標籤頁標題
+  Command 6: 切換標籤頁並朗讀標籤頁標題
+  Command 7: 切換標籤頁並朗讀標籤頁標題
+  Command 8: 切換標籤頁並朗讀標籤頁標題
+  Command 9: 切換標籤頁並朗讀標籤頁標題
+  Command G: 尋找下一個或上一個符合項目並朗讀
+  Command 左方括號: 返回上一頁或前往下一頁
+  Command R: 重新載入頁面並報讀
+  Command 右方括號: 返回上一頁或前往下一頁
+  Command Shift G: 尋找下一個或上一個符合項目並朗讀
+  Command Shift 左方括號: 切換標籤頁並朗讀標籤頁標題
+  Command Shift 右方括號: 切換標籤頁並朗讀標籤頁標題
+  Control Shift Tab: 切換標籤頁並朗讀標籤頁標題
+  Control Tab: 切換標籤頁並朗讀標籤頁標題
+  Enter: 在尋找列中：尋找下一個或上一個符合項目並朗讀
+  Shift Enter: 在尋找列中：尋找下一個或上一個符合項目並朗讀
+
+捷徑
+
+  按鍵: 功能說明
+  Escape: 從描述輸入框移至從頭朗讀資料夾與捷徑列表
+
+Spotify
+
+  按鍵: 功能說明
+  Command 下方向鍵: 傳送 Spotify 的調低音量快捷鍵並朗讀「調低音量」
+  Command 左方向鍵: 傳送 Spotify 的上一首曲目快捷鍵並朗讀「上一首曲目」
+  Command 右方向鍵: 傳送 Spotify 的下一首曲目快捷鍵並朗讀「下一首曲目」
+  Command 上方向鍵: 傳送 Spotify 的調高音量快捷鍵並朗讀「調高音量」
+
+Spotlight
+
+  按鍵: 功能說明
+  Shift Tab: 在 Spotlight 中：移至上一個控制項，包括麥克風
+  Tab: 在 Spotlight 中：移至下一個控制項，包括麥克風
+
+系統設定
+
+  按鍵: 功能說明
+  Control Command 1: 移至側邊欄；若無法使用鍵盤焦點，則改用檢閱游標
+  Control Command 2: 移至設定面板；若無法使用鍵盤焦點，則改用檢閱游標
+  Control Command 3: 移至搜尋欄位；若無法使用鍵盤焦點，則改用檢閱游標
+
+TV
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  C: 跳至下一個以該字母開頭的項目
+  D: 跳至下一個以該字母開頭的項目
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋，並朗讀搜尋結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個展示列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 執行搜尋，並朗讀搜尋結果
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個展示列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Enter: 開啟項目詳細頁面（例如單集詳情）而不直接播放
+  Shift Tab: 上一個區域
+  空白鍵: 播放項目，或切換播放與暫停
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面、播放器
+  TurnOver Shift N: 朗讀正在播放的內容
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+TurnOver 設定
+
+  按鍵: 功能說明
+  Shift Tab: 上一個控制項
+  Tab: 下一個控制項：先移至側邊欄，再依序移至該區段的控制項
+
+WhatsApp
+
+  按鍵: 功能說明
+  Command 下方向鍵: 最後一個項目
+  Command 上方向鍵: 第一個項目
+  Control Command 1: 朗讀最新一則訊息
+  Control Command 2: 朗讀倒數第 2 則訊息
+  Control Command 3: 朗讀倒數第 3 則訊息
+  Control Command 4: 朗讀倒數第 4 則訊息
+  Control Command 5: 朗讀倒數第 5 則訊息
+  Control Command 6: 朗讀倒數第 6 則訊息
+  Control Command 7: 朗讀倒數第 7 則訊息
+  Control Command 8: 朗讀倒數第 8 則訊息
+  Control Command 9: 朗讀倒數第 9 則訊息
+  下方向鍵: 下一則訊息或下一個對話
+  End: 最後一個項目
+  Enter: 開啟對話，或啟用該則訊息（例如連結或照片）
+  Escape: 返回訊息輸入框
+  Home: 第一個項目
+  數字鍵盤 Enter: 開啟對話，或啟用該則訊息（例如連結或照片）
+  Shift Tab: 返回上一個區域
+  Tab: 依畫面順序前往下一個區域：分類、對話、訊息、訊息輸入框
+  上方向鍵: 上一則訊息或上一個對話
+
+Zoom
+
+  按鍵: 功能說明
+  Command Shift 2: 朗讀目前在會議中發言的人
+  Command Shift A: 在會議中靜音或取消靜音您的麥克風，並報讀目前狀態
+  Command Shift V: 在會議中開啟或關閉您的視訊，並報讀目前狀態
+  Option Command 4: 在會議中傳送表情反應並朗讀
+  Option Command 5: 在會議中傳送表情反應並朗讀
+  Option Command 6: 在會議中傳送表情反應並朗讀
+  Option Command 7: 在會議中傳送表情反應並朗讀
+  Option Command 8: 在會議中傳送表情反應並朗讀
+  Option Command 9: 在會議中傳送表情反應並朗讀
+  Option Y: 在會議中舉手或放下手，並報讀目前狀態
+
+
+JAWS 按鍵：完整按鍵參考
+
+本頁由 TurnOver 內建的指令表自動產生（`turnover-coretest --keys-reference`，2026 年 12 月 11 日），因此與隨附的建置版本完全相符。請勿手動編輯。
+
+JAWS 鍵盤風格採用 JAWS 的手提電腦配置。按鍵組合中的 TurnOver 代表 JAWS 鍵：即 Caps Lock，或同時按下 Control 與 Option。以下僅列出與 NVDA 不同的 JAWS 專屬按鍵；其餘按鍵均與 NVDA 相同，完整列表請參閱NVDA 按鍵頁面。開啟鍵盤說明（位於 TurnOver 選單的「按鍵」項目）後，按下任何按鍵都會朗讀其功能而不實際執行；按下 Command Control 逗號鍵，再按斜線鍵，即可列出目前位置可用的所有按鍵。
+
+按下 Command Control 逗號鍵，再按 K，即可切換鍵盤風格。以 Command Control 逗號鍵開頭的 TurnOver 原生指令在所有風格中皆相同，詳情請參閱TurnOver 指令層。
+
+當 TurnOver 確認焦點位於不可編輯的項目時，Option 搭配字母鍵的 Windows 快捷鍵即可運作。
+
+JAWS 按鍵
+
+  按鍵: 功能說明
+  TurnOver 3: 將下一個按鍵原封不動地傳送給應用程式（NVDA+F2）
+  TurnOver 6: 在 TurnOver 選單中開啟設定（JAWS：Insert+F2、Insert+6）
+  TurnOver 8: 在滑鼠指標所在位置按一下滑鼠左鍵（NVDA+左方括號鍵）
+  TurnOver 9: 在滑鼠指標所在位置按一下滑鼠右鍵（NVDA+右方括號鍵）
+  TurnOver 單引號鍵: 將焦點移至此處；將鍵盤焦點移至物件導覽所在的項目
+  TurnOver 反斜線鍵: 展開或收合顯示三角形（VO-反斜線鍵）
+  TurnOver 逗號鍵: 朗讀目前字元。連按兩次朗讀字元名稱；連按三次朗讀字元編碼（JAWS：Insert+數字鍵盤 5）
+  TurnOver Escape: 重新建置頁面的瀏覽模式檢視（NVDA+F5）
+  TurnOver F1: 朗讀項目的說明標籤（VO-Shift-H）
+  TurnOver F10: 應用程式選擇器；列出所有已開啟視窗的應用程式及系統提示以供切換（Windows：Windows+Tab、工作檢視）
+  TurnOver F11: 狀態選單；列出選單列右側的狀態選單，TurnOver 本身的項目列於最後（Windows：Windows+B）
+  TurnOver F2: 在 TurnOver 選單中開啟設定（JAWS：Insert+F2、Insert+6）
+  TurnOver F3: 尋找上次搜尋的下一個符合項目（VO-G；NVDA+F3）
+  TurnOver F4: 結束 TurnOver
+  TurnOver F5: 表單欄位列表；列出頁面的表單欄位與按鈕，按 Enter 即可跳至該項目。在 Word 與 Excel 中則開啟其元素列表（JAWS：Insert+F5）
+  TurnOver F6: 標題列表；列出頁面的標題，按 Enter 即可跳至該標題。在 Word 與 Excel 中則開啟其元素列表（JAWS：Insert+F6）
+  TurnOver F7: 連結列表；列出頁面的連結，按 Enter 即可跳至該連結。在 Word 與 Excel 中則開啟其元素列表（JAWS：Insert+F7）
+  TurnOver F9: 將檢閱游標所在位置標記為複製文字的起點（NVDA+F9）
+  TurnOver H: 朗讀目前句子
+  TurnOver I: 朗讀目前行。連按兩次拼讀該行
+  TurnOver J: 移至上一個字詞並朗讀，如同按下 Option 左方向鍵（JAWS：Insert+左方向鍵、Caps Lock J）
+  TurnOver K: 朗讀檢閱游標所在的字詞；連按兩次拼讀該字詞（NVDA+Control+句號鍵）
+  TurnOver L: 移至下一個字詞並朗讀，如同按下 Option 右方向鍵（JAWS：Insert+右方向鍵、Caps Lock L）
+  TurnOver M: 移至上一個字元並朗讀，如同按下左方向鍵（JAWS：Caps Lock M）
+  TurnOver N: 朗讀下一句（VO-Command-Page Down）
+  TurnOver O: 移至下一行並朗讀，如同按下下方向鍵（JAWS：Caps Lock O）
+  TurnOver P: 移至滑鼠指標下的項目；將物件導覽移至滑鼠指標所在的項目（NVDA+Shift+N）
+  TurnOver 句號鍵: 移至下一個字元並朗讀，如同按下右方向鍵（JAWS：Caps Lock 句號鍵）
+  TurnOver Q: 應用程式與模組；朗讀目前使用的應用程式模組以及應用程式名稱與版本（NVDA+Control+F1）
+  TurnOver S: 開啟或關閉動態內容變更的朗讀回報
+  TurnOver 分號鍵: 將物件導覽移回目前焦點所在位置
+  TurnOver U: 移至上一行並朗讀，如同按下上方向鍵（JAWS：Caps Lock U）
+  TurnOver V: 在 TurnOver 選單中開啟設定（JAWS：Insert+F2、Insert+6）
+  TurnOver Y: 朗讀上一句（VO-Command-Page Up）
+  TurnOver Z: 在文件中切換瀏覽模式與焦點模式
+  TurnOver Control F1: 開啟日誌；將導覽物件的詳細資訊寫入日誌並開啟日誌（NVDA+F1）
+  TurnOver Control F12: 朗讀時間（包含秒數）。連按兩次朗讀今年第幾週（JAWS：Control+Insert+F12）
+  TurnOver Control F7: 朗讀連結指向的網址或目標位置（NVDA+K）
+  TurnOver Control H: 列出 TurnOver 最近朗讀的內容，最新的排在最前；按 Return 可重新朗讀（JAWS：Insert+空白鍵，H）
+  TurnOver Control I: 朗讀目前段落
+  TurnOver Control O: 朗讀下一個段落（VO-Shift-Page Down）
+  TurnOver Control U: 朗讀上一個段落（VO-Shift-Page Up）
+  TurnOver Control V: 朗讀前景應用程式的名稱與版本（JAWS：Insert+Control+V）
+  TurnOver 左方向鍵: 移至視窗中的上一個項目
+  TurnOver 左方括號鍵: 將滑鼠指標移至此項目；將滑鼠指標移至物件導覽所在的項目（NVDA+Shift+M）
+  TurnOver Option V: 點字模式；在「跟隨游標」與「顯示語音內容」之間切換點字顯示（NVDA+Alt+T）
+  TurnOver Option X: 朗讀剪貼簿中的文字（NVDA+C）
+  TurnOver 右方向鍵: 視窗中的下一個項目；移至視窗中的下一個項目，無論該項目能否取得焦點
+  TurnOver Shift A: 朗讀已選取的文字。連按兩次拼讀（JAWS：Insert+Shift+下方向鍵）
+  TurnOver Shift 逗號鍵: 朗讀焦點所在項目的快捷鍵（NVDA+Control+Shift+句號鍵）
+  TurnOver Shift F1: 朗讀項目說明；在文字中朗讀字詞與字元，連按兩次朗讀行數（VO-F3、VO-F3-F3）
+  TurnOver Shift J: 從行首朗讀至游標所在位置。連按兩次拼讀（JAWS：Insert+Home）
+  TurnOver Shift L: 從游標所在位置朗讀至行尾。連按兩次拼讀（JAWS：Insert+Page Up）
+  TurnOver Shift N: 朗讀狀態列（若視窗有狀態列）（NVDA+Shift+End）
+  TurnOver Shift Y: 朗讀目前視窗的標題。連按兩次拼讀
+  TurnOver Control Shift H: 捷徑列表；列出目前位置可用的快捷鍵，優先顯示應用程式自身的快捷鍵；按 Enter 執行
+  TurnOver Control Shift J: 開啟 TurnOver 選單：設定、按鍵、工具、輔助說明、結束
+  TurnOver Option Shift C: 在表格中朗讀欄標題（連按兩次從此處往下朗讀整欄）；在其他位置朗讀字元（連按兩次以音標拼讀）（VO-C、VO-C-C）
+  TurnOver Option Shift R: 朗讀列標題；連按兩次從此處往右朗讀至列尾（VO-R、VO-R-R）
+  TurnOver Shift Page Down: 將檢閱游標移至下一頁（NVDA+Page Down；手提電腦：NVDA+Shift+Page Down）
+  TurnOver Shift Page Up: 將檢閱游標移至上一頁（NVDA+Page Up；手提電腦：NVDA+Shift+Page Up）
+
+TurnOver
+
+  按鍵: 功能說明
+  Option Command Escape: 強制結束應用程式；列出執行中的應用程式以強制結束其中一個，並要求確認（Mac「強制結束」視窗的語音版本）
+
+NVDA 按鍵
+
+  按鍵: 功能說明
+  TurnOver 7: 開啟或關閉檢閱游標跟隨焦點（NVDA+7）
+  TurnOver B: 朗讀前景視窗中的所有內容（NVDA+B）
+  TurnOver C: 朗讀剪貼簿中的文字（NVDA+C）
+  TurnOver End: 將檢閱游標移至行尾（NVDA+End）
+  TurnOver Home: 將檢閱游標移至行首（NVDA+Home）
+  TurnOver X: 重複朗讀上一句話（NVDA+X）
+  TurnOver Command End: 將檢閱游標移至選取範圍結尾（NVDA+Alt+End）
+  TurnOver Command Home: 將檢閱游標移至選取範圍開頭（NVDA+Alt+Home）
+  TurnOver Command J: 減慢點字自動捲動速度（NVDA+Alt+J）
+  TurnOver Command K: 開啟或關閉點字自動捲動（NVDA+Alt+K）
+  TurnOver Command L: 加快點字自動捲動速度（NVDA+Alt+L）
+  TurnOver Command T: 點字模式；在「跟隨游標」與「顯示語音內容」之間切換點字顯示（NVDA+Alt+T）
+  TurnOver Control A: 開啟 TurnOver 的「點字」設定（NVDA+Control+A：選取點字顯示器設定）
+  TurnOver Control B: 開啟 TurnOver 的「網頁」設定（NVDA+Control+B：瀏覽模式設定）
+  TurnOver Control C: 儲存設定（NVDA+Control+C）
+  TurnOver Control D: 開啟 TurnOver 的「文件」設定（NVDA+Control+D：文件格式設定）
+  TurnOver Control End: 將檢閱游標移至最後一行（NVDA+Control+End）
+  TurnOver Control F3: 重新載入外掛程式（NVDA+Control+F3）
+  TurnOver Control G: 開啟 TurnOver 的「設定」（NVDA+Control+G：一般設定）
+  TurnOver Control Home: 將檢閱游標移至第一行（NVDA+Control+Home）
+  TurnOver Control K: 開啟 TurnOver 的「鍵盤」設定（NVDA+Control+K：鍵盤設定）
+  TurnOver Control M: 開啟 TurnOver 的「設定」（NVDA+Control+M：滑鼠設定）
+  TurnOver Control P: 設定檔：手動切換或針對特定應用程式套用的語音、朗讀詳細程度、網頁與點字設定組合（NVDA+Control+P）
+  TurnOver Control 句號鍵: 朗讀檢閱游標所在的字詞；連按兩次拼讀該字詞（NVDA+Control+句號鍵）
+  TurnOver Control R: 回復至上次儲存的設定（NVDA+Control+R）
+  TurnOver Control S: 開啟 TurnOver 的「語音」設定（NVDA+Control+S：選取語音合成器設定）
+  TurnOver Control 空白鍵: 返回頁面；從頁面內的互動元件返回該頁面的瀏覽模式（NVDA+Control+空白鍵）
+  TurnOver Control T: 循環切換點字跟隨模式：自動、焦點或檢閱游標（NVDA+Control+T）
+  TurnOver 下方向鍵: 將檢閱游標移至下一行（NVDA+下方向鍵，手提電腦）
+  TurnOver Option End: 將檢閱游標移至選取範圍結尾（NVDA+Alt+End）
+  TurnOver Option Home: 將檢閱游標移至選取範圍開頭（NVDA+Alt+Home）
+  TurnOver Option J: 減慢點字自動捲動速度（NVDA+Alt+J）
+  TurnOver Option K: 開啟或關閉點字自動捲動（NVDA+Alt+K）
+  TurnOver Option L: 加快點字自動捲動速度（NVDA+Alt+L）
+  TurnOver Option T: 點字模式；在「跟隨游標」與「顯示語音內容」之間切換點字顯示（NVDA+Alt+T）
+  TurnOver 右方括號鍵: 在滑鼠指標所在位置按一下滑鼠右鍵（NVDA+右方括號鍵）
+  TurnOver Shift D: 音訊閃避：不閃避、輸出語音時閃避、總是閃避（NVDA+Shift+D）
+  TurnOver Shift 往前刪除鍵: 項目在螢幕上的位置；朗讀物件導覽所在項目於螢幕上的位置（NVDA+Shift+Delete）
+  TurnOver Shift End: 朗讀狀態列（若視窗有狀態列）（NVDA+Shift+End）
+  TurnOver Shift F: 朗讀檢閱游標位置的文字格式（NVDA+Shift+F）
+  TurnOver Shift F9: 將檢閱游標移至已標記的起點（NVDA+Shift+F9）
+  TurnOver Shift M: 將滑鼠指標移至此項目；將滑鼠指標移至物件導覽所在的項目（NVDA+Shift+M）
+  TurnOver Shift 句號鍵: 朗讀檢閱游標所在的行；連按兩次拼讀（NVDA+Shift+句號鍵）
+  TurnOver Shift 空白鍵: 開啟或關閉單鍵導覽；針對目前頁面開啟或關閉單鍵導覽，讓網頁本身的字母快捷鍵可正常運作（NVDA+Shift+空白鍵）
+  TurnOver Shift Z: 針對此應用程式開啟或關閉睡眠模式：TurnOver 將保持靜音，並將所有按鍵直接傳送給應用程式（NVDA+Shift+Z）
+  TurnOver 上方向鍵: 將檢閱游標移至上一行（NVDA+上方向鍵，手提電腦）
+  TurnOver Control 左方向鍵: 將檢閱游標移至上一個字詞（NVDA+Control+左方向鍵）
+  TurnOver Control 左方括號鍵: 按住或放開滑鼠左鍵（NVDA+Control+左方括號鍵）
+  TurnOver Control 右方向鍵: 將檢閱游標移至下一個字詞（NVDA+Control+右方向鍵）
+  TurnOver Control 右方括號鍵: 按住或放開滑鼠右鍵（NVDA+Control+右方括號鍵）
+  TurnOver Control Shift F1: 標記日誌；再按一次則複製自標記處以來的日誌內容（NVDA+Control+Shift+F1）
+  TurnOver Control Shift 句號鍵: 朗讀焦點所在項目的快捷鍵（NVDA+Control+Shift+句號鍵）
+  TurnOver Shift 左方括號鍵: 移至上一個項目，並自動進出群組（NVDA+Shift+左方括號鍵）
+  TurnOver Shift 右方括號鍵: 移至下一個項目，並自動進出群組（NVDA+Shift+右方括號鍵）
+  TurnOver Control Shift 下方向鍵: 調低目前語音設定值（NVDA+Shift+Control+下方向鍵）
+  TurnOver Control Shift 左方向鍵: 切換至上一個語音設定項目（NVDA+Shift+Control+左方向鍵）
+  TurnOver Control Shift Page Down: 大幅調低目前語音設定值（NVDA+Shift+Control+Page Down）
+  TurnOver Control Shift Page Up: 大幅調高目前語音設定值（NVDA+Shift+Control+Page Up）
+  TurnOver Control Shift 右方向鍵: 切換至下一個語音設定項目：聲音、語速、音量、標點符號（NVDA+Shift+Control+右方向鍵）
+  TurnOver Control Shift 上方向鍵: 調高目前語音設定值（NVDA+Shift+Control+上方向鍵）
+
+語音
+
+  按鍵: 功能說明
+  TurnOver 2: 循環切換打字字元朗讀：關閉、僅在編輯欄位中、總是朗讀
+  TurnOver 4: 開啟或關閉指令鍵朗讀
+  TurnOver 5: 開啟或關閉動態內容變更的朗讀回報
+  TurnOver Control 下方向鍵: 減慢語速
+  TurnOver Control 上方向鍵: 加快語速
+
+系統
+
+  按鍵: 功能說明
+  TurnOver 1: 開啟或關閉輸入說明：按下任何按鍵都會朗讀其功能
+  TurnOver F12: 朗讀時間。連按兩次朗讀日期
+  TurnOver R: 透過螢幕文字辨識（OCR）辨識視窗內的文字，可用方向鍵閱讀並按 Return 點選。在辨識結果中再按一次會重新辨識。連按兩次則改為辨識按鈕、欄位與圖示
+  TurnOver 斜線鍵: 捷徑列表；列出目前位置可用的快捷鍵，優先顯示應用程式自身的快捷鍵；按 Enter 執行
+  TurnOver T: 朗讀目前視窗的標題。連按兩次拼讀
+  TurnOver Tab: 朗讀焦點所在的物件
+  Control Command M: 開啟 TurnOver 選單：設定、按鍵、工具、輔助說明、結束
+  TurnOver Shift B: 朗讀電池電量
+
+瀏覽模式
+
+  按鍵: 功能說明
+  TurnOver 空白鍵: 在文件中切換瀏覽模式與焦點模式
+
+選單
+
+  按鍵: 功能說明
+  Control F2: 開啟應用程式的選單列
+
+物件導覽
+
+  按鍵: 功能說明
+  TurnOver 退格鍵: 將物件導覽移回目前焦點所在位置
+  TurnOver Enter: 啟用物件導覽所在的項目：按下按鈕，或將焦點放入欄位以便輸入
+  TurnOver Shift 退格鍵: 將焦點移至此處；將鍵盤焦點移至物件導覽所在的項目
+  TurnOver Shift O: 朗讀物件導覽所在的項目
+  TurnOver Shift 下方向鍵: 進入內部，移至目前項目內的第一個子項目
+  TurnOver Shift 左方向鍵: 移至視窗中的上一個項目
+  TurnOver Shift 右方向鍵: 視窗中的下一個項目；移至視窗中的下一個項目，無論該項目能否取得焦點
+  TurnOver Shift 上方向鍵: 退出至上層，移至包含目前項目的外層項目
+
+文字檢閱
+
+  按鍵: 功能說明
+  TurnOver A: 從插入點開始朗讀至文字結尾
+  TurnOver 往前刪除鍵: 朗讀插入點所在位置：若應用程式提供，則回報頁數與行數
+  TurnOver F: 朗讀插入點位置的文字格式（NVDA+F）
+  TurnOver G: 尋找上次搜尋的下一個符合項目（VO-G；NVDA+F3）
+  TurnOver W: 朗讀目前字詞。連按兩次拼讀
+  TurnOver Control F: 尋找文字：輸入文字後按 Return，焦點會停留在符合項目上（VO-F；NVDA+Control+F）
+  TurnOver Shift F3: 尋找上次搜尋的上一個符合項目（VO-Shift-G；NVDA+Shift+F3）
+  TurnOver Shift G: 尋找上次搜尋的上一個符合項目（VO-Shift-G；NVDA+Shift+F3）
+  TurnOver Shift P: 朗讀目前段落
+  TurnOver Shift S: 朗讀已選取的文字
+
+Windows 按鍵
+
+  按鍵: 功能說明
+  F10: 開啟應用程式選單；若已開啟則關閉（Windows：Alt 或 F10）。單按 Command 亦可
+  應用程式鍵: 開啟右鍵選單，如同按下 Control+Return（Windows：應用程式鍵、Shift+F10）。單按右 Option 亦可
+  Command F4: 結束應用程式（Windows：Alt+F4）
+  Control Escape: 移至 Dock（Windows：Windows 鍵）。單按左 Option 亦可
+  Control F4: 關閉視窗或標籤頁（Windows：Control+F4）
+  Option A: 開啟或關閉控制中心
+  Option B: 狀態選單；列出選單列右側的狀態選單，TurnOver 本身的項目列於最後（Windows：Windows+B）
+  Option D: 在 Finder 中開啟桌面資料夾，可使用方向鍵瀏覽其中的項目（Windows：Windows+D）
+  Option E: 在 Finder 中開啟個人專屬資料夾
+  Option I: 開啟系統設定
+  Option M: 縮到最小目前應用程式的所有視窗
+  Option N: 開啟或關閉通知中心
+  Option 句號鍵: 開啟表情符號選擇器
+  Option R: 開啟 Spotlight
+  Option S: 開啟 Spotlight
+  Option T: 移至 Dock（Windows：Windows 鍵）。單按左 Option 亦可
+  Option Tab: 應用程式選擇器；列出所有已開啟視窗的應用程式及系統提示以供切換（Windows：Windows+Tab、工作檢視）
+  Shift F10: 開啟右鍵選單，如同按下 Control+Return（Windows：應用程式鍵、Shift+F10）。單按右 Option 亦可
+  Control Command 退格鍵: 強制結束，如同工作管理員的快捷鍵（Windows：Control+Shift+Escape）
+  Control Command 往前刪除鍵: 強制結束，如同工作管理員的快捷鍵（Windows：Control+Shift+Escape）
+  Control Shift Escape: 強制結束，如同工作管理員的快捷鍵（Windows：Control+Shift+Escape）
+  Option 下方向鍵: 將目前視窗縮到最小
+  Option Shift S: 開始選取螢幕截圖範圍
+
+全部朗讀期間
+
+以下按鍵僅在「全部朗讀」進行時有效。
+
+  按鍵: 功能說明
+  左方向鍵: 全部朗讀期間：退回上一句並繼續朗讀（JAWS：左方向鍵）
+  Page Down: 全部朗讀期間：減慢語速，僅限本次全部朗讀有效（JAWS：Page Down）
+  Page Up: 全部朗讀期間：加快語速，僅限本次全部朗讀有效（JAWS：Page Up）
+  右方向鍵: 全部朗讀期間：前進至下一句並繼續朗讀（JAWS：右方向鍵）
+
+在各應用程式中
+
+以下為各應用程式模組於應用程式層級新增的專屬按鍵，僅在該應用程式中有效；上述通用按鍵同樣適用。部分指令僅在對應的控制項或視窗中生效。屬於應用程式內文件層級的按鍵（如 Word 的標題、註解與表格，或網頁的快速導覽鍵）請參閱應用程式支援與閱讀與全部朗讀。
+
+App Store
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  退格鍵: 取消應用程式下載
+  C: 跳至下一個以該字母開頭的項目
+  Command F: 前往搜尋欄位
+  D: 跳至下一個以該字母開頭的項目
+  往前刪除鍵: 取消應用程式下載
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋並朗讀結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個展示列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 開啟應用程式頁面，或按下按鈕
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個展示列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Tab: 上一個區域
+  空白鍵: 操作應用程式按鈕：開啟、取得、更新或重新下載；付費項目需再按一次確認；下載期間會朗讀進度
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+計算機
+
+  按鍵: 功能說明
+  Enter: 計算等號並朗讀結果
+  Escape: 清除
+  數字鍵盤 Enter: 計算等號並朗讀結果
+
+行事曆
+
+  按鍵: 功能說明
+  Command T: 返回今天
+  下方向鍵: 當天的下一個行程
+  Enter: 儲存行程、朗讀其內容並前往該日期
+  左方向鍵: 前一天
+  Option 下方向鍵: 下星期的同一天
+  Option 上方向鍵: 上星期的同一天
+  右方向鍵: 後一天，並朗讀當天有多少個行程
+  Shift Tab: 行程方框的上一個欄位
+  空白鍵: 按下行程方框的按鈕
+  Tab: 行程方框的下一個欄位
+  上方向鍵: 當天的上一個行程
+
+Claude
+
+  按鍵: 功能說明
+  Command 1: 切換至近期或新的 Claude 對話
+  Command 2: 切換至近期或新的 Claude 對話
+  Command 3: 切換至近期或新的 Claude 對話
+  Command 4: 切換至近期或新的 Claude 對話
+  Command 5: 切換至近期或新的 Claude 對話
+  Command 6: 切換至近期或新的 Claude 對話
+  Command 7: 切換至近期或新的 Claude 對話
+  Command 8: 切換至近期或新的 Claude 對話
+  Command 9: 切換至近期或新的 Claude 對話
+  Command N: 切換至近期或新的 Claude 對話
+  下方向鍵: 朗讀所選的 Claude 指令
+  Enter: 選取 Claude 選單項目
+  數字鍵盤 Enter: 確認刪除 Claude 工作階段
+  空白鍵: 選取 Claude 選單項目
+  TurnOver Shift R: 朗讀 Claude 的最新回覆
+  TurnOver 空白鍵: 啟用 Claude 中焦點所在的選單項目
+  上方向鍵: 朗讀所選的 Claude 指令
+
+Codex
+
+  按鍵: 功能說明
+  Control 1: 切換至指定編號的 Codex 對話
+  Control 2: 切換至指定編號的 Codex 對話
+  Control 3: 切換至指定編號的 Codex 對話
+  Control 4: 切換至指定編號的 Codex 對話
+  Control 5: 切換至指定編號的 Codex 對話
+  Control 6: 切換至指定編號的 Codex 對話
+  Control 7: 切換至指定編號的 Codex 對話
+  Control 8: 切換至指定編號的 Codex 對話
+  Control 9: 切換至指定編號的 Codex 對話
+  TurnOver Shift R: 朗讀最新的 Codex 回覆
+
+聯絡人
+
+  按鍵: 功能說明
+  Shift Tab: 從聯絡人名片返回列表
+  Tab: 從列表移至該聯絡人的名片，並以頁面方式朗讀
+
+Discord
+
+  按鍵: 功能說明
+  Command 下方向鍵: 最後一項
+  Command 上方向鍵: 第一項
+  Control Command 1: 朗讀最新一則訊息
+  Control Command 2: 朗讀倒數第 2 則最新訊息
+  Control Command 3: 朗讀倒數第 3 則最新訊息
+  Control Command 4: 朗讀倒數第 4 則最新訊息
+  Control Command 5: 朗讀倒數第 5 則最新訊息
+  Control Command 6: 朗讀倒數第 6 則最新訊息
+  Control Command 7: 朗讀倒數第 7 則最新訊息
+  Control Command 8: 朗讀倒數第 8 則最新訊息
+  Control Command 9: 朗讀倒數第 9 則最新訊息
+  下方向鍵: 下一則訊息或對話
+  End: 最後一項
+  Enter: 開啟對話，或點選訊息內容（例如連結、照片）
+  Escape: 返回訊息輸入框
+  Home: 第一項
+  數字鍵盤 Enter: 開啟對話，或點選訊息內容（例如連結、照片）
+  Shift Tab: 返回上一個區域
+  Tab: 前往下一個區域，依畫面順序：分區、對話、訊息、訊息輸入框
+  上方向鍵: 上一則訊息或對話
+
+Finder
+
+  按鍵: 功能說明
+  退格鍵: 前往上層資料夾（Windows：退格鍵）
+  Command 下方向鍵: 開啟所選項目（Command 下方向鍵）；若 Finder 忽略指令，會再次要求開啟資料夾
+  Command 上方向鍵: 前往上層資料夾（Command 上方向鍵）；若 Finder 忽略指令，會再次要求
+  往前刪除鍵: 將所選項目移至垃圾桶（Windows：Delete）
+  下方向鍵: 開啟「快速查看」時，按方向鍵會朗讀選取移動到的檔案
+  Enter: 開啟所選項目，如同 Windows 檔案總管（Windows 風格；Mac 原生為 Command 下方向鍵）
+  F2: 重新命名所選項目：F2（如同 Windows 檔案總管）或 Shift Return（Windows 風格）
+  左方向鍵: 開啟「快速查看」時，按方向鍵會朗讀選取移動到的檔案
+  數字鍵盤 Enter: 開啟所選項目，如同 Windows 檔案總管（Windows 風格；Mac 原生為 Command 下方向鍵）
+  右方向鍵: 開啟「快速查看」時，按方向鍵會朗讀選取移動到的檔案
+  Shift Enter: 重新命名所選項目：F2（如同 Windows 檔案總管）或 Shift Return（Windows 風格）
+  Shift Tab: 移至側邊欄；在工具列的第一個按鈕按下 Shift Tab 會返回側邊欄
+  Tab: 從檔案列表按 Tab 移至側邊欄
+  上方向鍵: 開啟「快速查看」時，按方向鍵會朗讀選取移動到的檔案
+
+無邊記
+
+  按鍵: 功能說明
+  左方向鍵: 左側的白板
+  右方向鍵: 右側的白板
+
+Keynote
+
+  按鍵: 功能說明
+  下方向鍵: 切換至上一張或下一張投影片並朗讀（Keynote 切換時本身不會朗讀）
+  End: 切換至上一張或下一張投影片並朗讀（Keynote 切換時本身不會朗讀）
+  Enter: 播放簡報期間：切換至下一張或上一張投影片並朗讀
+  Home: 切換至上一張或下一張投影片並朗讀（Keynote 切換時本身不會朗讀）
+  左方向鍵: 切換至上一張或下一張投影片並朗讀（Keynote 切換時本身不會朗讀）
+  N: 播放簡報期間：切換至下一張或上一張投影片並朗讀
+  P: 播放簡報期間：切換至下一張或上一張投影片並朗讀
+  Page Down: 切換至上一張或下一張投影片並朗讀（Keynote 切換時本身不會朗讀）
+  Page Up: 切換至上一張或下一張投影片並朗讀（Keynote 切換時本身不會朗讀）
+  右方向鍵: 切換至上一張或下一張投影片並朗讀（Keynote 切換時本身不會朗讀）
+  空白鍵: 播放簡報期間：切換至下一張或上一張投影片並朗讀
+  上方向鍵: 切換至上一張或下一張投影片並朗讀（Keynote 切換時本身不會朗讀）
+
+Kindle
+
+  按鍵: 功能說明
+  下方向鍵: 下一行；若在頁面最後一行則翻至下一頁
+  Page Down: 翻至下一頁並從第一行開始朗讀
+  Page Up: 翻至上一頁並從第一行開始朗讀
+  Shift Tab: 從 Kindle 頁面上的欄位移至下一個或上一個控制項
+  Tab: 從 Kindle 頁面上的欄位移至下一個或上一個控制項
+  上方向鍵: 上一行；若在頁面第一行則翻至上一頁的最後一行
+
+郵件
+
+  按鍵: 功能說明
+  Command 單引號鍵: 撰寫郵件時：增加引用層級並朗讀
+  Command Shift D: 撰寫郵件時：Command Shift D 傳送郵件並朗讀提示
+  Command Shift N: 檢查新郵件並朗讀提示
+  Command Shift U: 將郵件標示為已讀或未讀並朗讀狀態
+  下方向鍵: 在郵件列表中：立即朗讀下一封或上一封郵件，無須等待「郵件」回應
+  Enter: 搜尋時：按 Return 執行搜尋、朗讀結果筆數並移至結果列表
+  Escape: 閱讀郵件時：返回郵件列表（關閉該封郵件的獨立視窗）
+  Option Command 單引號鍵: 撰寫郵件時：減少引用層級並朗讀
+  Shift Tab: 從郵件列表移至信箱列表（Shift Tab）
+  Tab: 從信箱列表移至郵件列表（Tab）
+  上方向鍵: 在郵件列表中：立即朗讀下一封或上一封郵件，無須等待「郵件」回應
+
+地圖
+
+  按鍵: 功能說明
+  Command F: 搜尋地圖；輸入文字會直接進入搜尋欄位
+
+訊息
+
+  按鍵: 功能說明
+  Command 下方向鍵: 最後一項
+  Command T: 回應訊息：開啟點按回應（Tapback）列表，按 Return 選取（Command T）
+  Command 上方向鍵: 第一項
+  Control Command 1: 朗讀最新一則訊息
+  Control Command 2: 朗讀倒數第 2 則最新訊息
+  Control Command 3: 朗讀倒數第 3 則最新訊息
+  Control Command 4: 朗讀倒數第 4 則最新訊息
+  Control Command 5: 朗讀倒數第 5 則最新訊息
+  Control Command 6: 朗讀倒數第 6 則最新訊息
+  Control Command 7: 朗讀倒數第 7 則最新訊息
+  Control Command 8: 朗讀倒數第 8 則最新訊息
+  Control Command 9: 朗讀倒數第 9 則最新訊息
+  下方向鍵: 下一則訊息或對話
+  End: 最後一項
+  Enter: 開啟對話，或點選訊息內容（例如連結、照片）
+  Escape: 返回訊息輸入框
+  Home: 第一項
+  數字鍵盤 Enter: 開啟對話，或點選訊息內容（例如連結、照片）
+  Shift Tab: 返回上一個區域
+  Tab: 前往下一個區域，依畫面順序：分區、對話、訊息、訊息輸入框
+  上方向鍵: 上一則訊息或對話
+
+Microsoft Excel
+
+  按鍵: 功能說明
+  TurnOver Command C: 朗讀儲存格附註；連按兩次則顯示附註以供逐行閱讀（NVDA+Alt+C）
+  TurnOver Option C: 朗讀儲存格附註；連按兩次則顯示附註以供逐行閱讀（NVDA+Alt+C）
+  TurnOver 空白鍵: 儲存格檢閱；使用方向鍵朗讀周圍的儲存格，包含受保護的儲存格；按 Escape 結束（Excel 中的 NVDA+空白鍵）
+
+Microsoft Word
+
+  按鍵: 功能說明
+  Escape: 在功能區、側邊欄、狀態列或工具列中：返回文件內容
+  Shift Tab: 在工作表對話框中：移至上一個控制項，包含其按鈕
+  Tab: 在工作表對話框中：移至下一個控制項，包含其按鈕
+  TurnOver 下方向鍵: 在表格中：移至下方的儲存格，並將插入點置於開頭（NVDA 表格鍵；TurnOver 搭配方向鍵）
+  TurnOver 上方向鍵: 在表格中：移至上方的儲存格，並將插入點置於開頭（NVDA 表格鍵；TurnOver 搭配方向鍵）
+
+音樂
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  C: 跳至下一個以該字母開頭的項目
+  D: 跳至下一個以該字母開頭的項目
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋並朗讀結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個展示列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 執行搜尋並朗讀結果
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個展示列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Enter: 開啟該項目的詳細頁面（例如單集詳情）而非直接播放
+  Shift Tab: 上一個區域
+  空白鍵: 播放項目，或切換播放與暫停
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面、播放器
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+備忘錄
+
+  按鍵: 功能說明
+  Command 0: 切換備忘錄檢視方式並朗讀焦點項目
+  Command 1: 切換備忘錄檢視方式並朗讀焦點項目
+  Command 2: 切換備忘錄檢視方式並朗讀焦點項目
+  Command 3: 切換備忘錄檢視方式並朗讀焦點項目
+  Control Command 1: 直接前往資料夾列表
+  Control Command 2: 直接前往備忘錄列表
+  Control Command 3: 直接前往備忘錄內容
+  Shift Tab: 視窗的上一個區域
+  Tab: 視窗的下一個區域：資料夾、備忘錄列表、備忘錄內容
+
+Numbers
+
+  按鍵: 功能說明
+  下方向鍵: 進入工作表的第一個表格（Numbers 預設無法透過鍵盤選取）
+  Enter: 進入工作表的第一個表格（Numbers 預設無法透過鍵盤選取）
+  左方向鍵: 進入工作表的第一個表格（Numbers 預設無法透過鍵盤選取）
+  右方向鍵: 進入工作表的第一個表格（Numbers 預設無法透過鍵盤選取）
+  Tab: 進入工作表的第一個表格（Numbers 預設無法透過鍵盤選取）
+  上方向鍵: 進入工作表的第一個表格（Numbers 預設無法透過鍵盤選取）
+
+Pages
+
+  按鍵: 功能說明
+  下方向鍵: 在表格中：移至該方向的下一個儲存格
+  Escape: 離開表格，返回正文（Escape）
+  左方向鍵: 在表格中：移至該方向的下一個儲存格
+  右方向鍵: 在表格中：移至該方向的下一個儲存格
+  上方向鍵: 在表格中：移至該方向的下一個儲存格
+
+照片
+
+  按鍵: 功能說明
+  下方向鍵: 移至該方向的下一張照片並朗讀
+  左方向鍵: 移至該方向的下一張照片並朗讀
+  右方向鍵: 移至該方向的下一張照片並朗讀
+  上方向鍵: 移至該方向的下一張照片並朗讀
+
+Podcast
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  C: 跳至下一個以該字母開頭的項目
+  D: 跳至下一個以該字母開頭的項目
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋並朗讀結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個展示列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 執行搜尋並朗讀結果
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個展示列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Enter: 開啟該項目的詳細頁面（例如單集詳情）而非直接播放
+  Shift Tab: 上一個區域
+  空白鍵: 播放項目，或切換播放與暫停
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面、播放器
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+提醒事項
+
+  按鍵: 功能說明
+  Shift Tab: 從提醒事項移至列表清單
+  Tab: 從列表清單移至提醒事項
+
+Safari
+
+  按鍵: 功能說明
+  Command 1: 切換標籤頁並朗讀標籤頁標題
+  Command 2: 切換標籤頁並朗讀標籤頁標題
+  Command 3: 切換標籤頁並朗讀標籤頁標題
+  Command 4: 切換標籤頁並朗讀標籤頁標題
+  Command 5: 切換標籤頁並朗讀標籤頁標題
+  Command 6: 切換標籤頁並朗讀標籤頁標題
+  Command 7: 切換標籤頁並朗讀標籤頁標題
+  Command 8: 切換標籤頁並朗讀標籤頁標題
+  Command 9: 切換標籤頁並朗讀標籤頁標題
+  Command G: 尋找下一個或上一個符合項目並朗讀
+  Command 左方括號鍵: 返回上一頁或前往下一頁
+  Command R: 重新載入頁面並朗讀提示
+  Command 右方括號鍵: 返回上一頁或前往下一頁
+  Command Shift G: 尋找下一個或上一個符合項目並朗讀
+  Command Shift 左方括號鍵: 切換標籤頁並朗讀標籤頁標題
+  Command Shift 右方括號鍵: 切換標籤頁並朗讀標籤頁標題
+  Control Shift Tab: 切換標籤頁並朗讀標籤頁標題
+  Control Tab: 切換標籤頁並朗讀標籤頁標題
+  Enter: 在尋找列中：尋找下一個或上一個符合項目並朗讀
+  Shift Enter: 在尋找列中：尋找下一個或上一個符合項目並朗讀
+
+捷徑
+
+  按鍵: 功能說明
+  Escape: 從描述方框移出，改為從頂部開始朗讀資料夾與捷徑
+
+Spotify
+
+  按鍵: 功能說明
+  Command 下方向鍵: 傳送 Spotify 調低音量快捷鍵並朗讀「調低音量」
+  Command 左方向鍵: 傳送 Spotify 上一首快捷鍵並朗讀「上一首」
+  Command 右方向鍵: 傳送 Spotify 下一首快捷鍵並朗讀「下一首」
+  Command 上方向鍵: 傳送 Spotify 調高音量快捷鍵並朗讀「調高音量」
+
+Spotlight
+
+  按鍵: 功能說明
+  Shift Tab: 在 Spotlight 中：移至上一個控制項，包含麥克風按鈕
+  Tab: 在 Spotlight 中：移至下一個控制項，包含麥克風按鈕
+
+系統設定
+
+  按鍵: 功能說明
+  Control Command 1: 移至側邊欄；若無法使用鍵盤焦點則改用檢閱游標
+  Control Command 2: 移至設定面板；若無法使用鍵盤焦點則改用檢閱游標
+  Control Command 3: 移至搜尋欄位；若無法使用鍵盤焦點則改用檢閱游標
+
+TV
+
+  按鍵: 功能說明
+  A: 跳至下一個以該字母開頭的項目
+  B: 跳至下一個以該字母開頭的項目
+  C: 跳至下一個以該字母開頭的項目
+  D: 跳至下一個以該字母開頭的項目
+  下方向鍵: 下一個項目
+  E: 跳至下一個以該字母開頭的項目
+  End: 最後一個項目
+  Enter: 執行搜尋並朗讀結果
+  Escape: 返回上一頁
+  F: 跳至下一個以該字母開頭的項目
+  G: 跳至下一個以該字母開頭的項目
+  H: 跳至下一個以該字母開頭的項目
+  Home: 第一個項目
+  I: 跳至下一個以該字母開頭的項目
+  J: 跳至下一個以該字母開頭的項目
+  K: 跳至下一個以該字母開頭的項目
+  L: 跳至下一個以該字母開頭的項目
+  左方向鍵: 頁面的上一個展示列
+  M: 跳至下一個以該字母開頭的項目
+  N: 跳至下一個以該字母開頭的項目
+  數字鍵盤 Enter: 執行搜尋並朗讀結果
+  O: 跳至下一個以該字母開頭的項目
+  P: 跳至下一個以該字母開頭的項目
+  Q: 跳至下一個以該字母開頭的項目
+  R: 跳至下一個以該字母開頭的項目
+  右方向鍵: 頁面的下一個展示列
+  S: 跳至下一個以該字母開頭的項目
+  Shift Enter: 開啟該項目的詳細頁面（例如單集詳情）而非直接播放
+  Shift Tab: 上一個區域
+  空白鍵: 播放項目，或切換播放與暫停
+  T: 跳至下一個以該字母開頭的項目
+  Tab: 下一個區域：側邊欄、頁面、播放器
+  U: 跳至下一個以該字母開頭的項目
+  上方向鍵: 上一個項目
+  V: 跳至下一個以該字母開頭的項目
+  W: 跳至下一個以該字母開頭的項目
+  X: 跳至下一個以該字母開頭的項目
+  Y: 跳至下一個以該字母開頭的項目
+  Z: 跳至下一個以該字母開頭的項目
+
+TurnOver 設定
+
+  按鍵: 功能說明
+  Shift Tab: 上一個控制項
+  Tab: 下一個控制項：先移至側邊欄，再依序瀏覽該分區的控制項
+
+WhatsApp
+
+  按鍵: 功能說明
+  Command 下方向鍵: 最後一項
+  Command 上方向鍵: 第一項
+  Control Command 1: 朗讀最新一則訊息
+  Control Command 2: 朗讀倒數第 2 則最新訊息
+  Control Command 3: 朗讀倒數第 3 則最新訊息
+  Control Command 4: 朗讀倒數第 4 則最新訊息
+  Control Command 5: 朗讀倒數第 5 則最新訊息
+  Control Command 6: 朗讀倒數第 6 則最新訊息
+  Control Command 7: 朗讀倒數第 7 則最新訊息
+  Control Command 8: 朗讀倒數第 8 則最新訊息
+  Control Command 9: 朗讀倒數第 9 則最新訊息
+  下方向鍵: 下一則訊息或對話
+  End: 最後一項
+  Enter: 開啟對話，或點選訊息內容（例如連結、照片）
+  Escape: 返回訊息輸入框
+  Home: 第一項
+  數字鍵盤 Enter: 開啟對話，或點選訊息內容（例如連結、照片）
+  Shift Tab: 返回上一個區域
+  Tab: 前往下一個區域，依畫面順序：分區、對話、訊息、訊息輸入框
+  上方向鍵: 上一則訊息或對話
+
+Zoom
+
+  按鍵: 功能說明
+  Command Shift 2: 朗讀目前在會議中發言的人
+  Command Shift A: 在會議中將麥克風靜音或取消靜音，並朗讀目前狀態
+  Command Shift V: 在會議中開啟或關閉視訊鏡頭，並朗讀目前狀態
+  Option Command 4: 在會議中傳送回應表情並朗讀
+  Option Command 5: 在會議中傳送回應表情並朗讀
+  Option Command 6: 在會議中傳送回應表情並朗讀
+  Option Command 7: 在會議中傳送回應表情並朗讀
+  Option Command 8: 在會議中傳送回應表情並朗讀
+  Option Command 9: 在會議中傳送回應表情並朗讀
+  Option Y: 在會議中舉手或放下手，並朗讀目前狀態
+
+
+外掛程式
+
+外掛程式用來教導 TurnOver 如何處理某個應用程式：控制項該怎麼稱呼、哪些按鍵對應什麼功能、內容變更時要朗讀什麼，以及哪些內容該保持安靜。外掛程式是以資料而非程式碼寫成：只是一個包含資訊清單（manifest）與幾個 JSON 檔案的檔案夾。這代表不需要寫程式，外掛程式無法在你背後偷偷執行動作，而且任何人在安裝前都可以直接檢視其內容。
+
+使用外掛程式
+
+- 隨 TurnOver 內建的修正：由社群分享並獲專案採納的修正。它們會直接內建於程式中，並在外掛程式選單中標示為「隨 TurnOver 內建」。
+- 外掛程式庫（TurnOver 選單、「工具」、「外掛程式」、「外掛程式庫」）目前暫停提供。
+- 從檔案夾或剪貼簿安裝：位於同一個選單中，適合安裝別人傳送給你的外掛程式。
+- 重新載入外掛程式：編輯完外掛程式後使用。
+
+製作外掛程式
+
+1. 切換至目標應用程式，然後開啟 TurnOver 選單，選擇「工具」、「外掛程式」。
+2. 選擇自行為這個應用程式撰寫外掛程式：TurnOver 會建立一個入門檔案夾，內含指南以及該應用程式視窗與選單的快照，讓你可以查看應用程式如何命名各個項目。
+3. 或者選擇使用 AI 製作外掛程式：TurnOver 會將視窗的標籤、文字、選單以及自身日誌提供給 AI（不含你的打字與語音內容），由 AI 撰寫初稿，再由你檢視與修改。
+4. 編輯檔案後，選擇從檔案夾安裝我的外掛程式。每次修改後請重新載入外掛程式。
+
+詳細格式說明請參閱外掛程式指南：內容涵蓋資訊清單的欄位、規則如何指定控制項、如何為按鍵指派指令，以及用於找出錯誤的檢查工具。
+
+分享外掛程式
+
+最快的方式是在 TurnOver 內直接建立修正（使用 VoiceOver（旁白）按鍵時按 VO-斜線，或開啟「此應用程式」、「變更目前所在項目」）：在清單中選擇在 GitHub 上分享我的變更。TurnOver 會複製該修正並開啟簡短表單。獲專案採納的修正會隨 TurnOver 內建提供給所有人使用。詳細步驟請參閱協助 TurnOver 閱讀你的應用程式。
+
+外掛程式庫目前暫停服務（自 2026 年 10 月起）：大家分享的修正改為直接隨 TurnOver 版本提供。
+
+外掛程式無法做到的事
+
+執行程式碼、連線至網際網路、讀取未指定的其他應用程式內容，或更改 TurnOver 的設定。這些限制正是設計重點：螢幕閱讀器看得到你畫面上的一切，外掛程式不應擴大這個權限範圍。
+
+
+協助 TURNOVER 閱讀你的應用程式
+
+沒有人比你更清楚一個應用程式應該聽起來如何。你有幾種方式可以協助 TurnOver 更好地朗讀應用程式，從花一分鐘回報，到使用你自己的 AI 助理打造修正都可以。選擇最適合你的方式開始，每一種都很有幫助。
+
+讓該應用程式位於最前景，開啟 TurnOver 選單（Command Control 逗號，然後按 M），選擇「此應用程式」，再選擇協助改進這個應用程式。
+
+告訴我們出了什麼問題
+
+選擇告訴我們出了什麼問題。瀏覽器會開啟一份簡短表單，裡面已預先填入該應用程式、你的 TurnOver 版本，以及應用程式的建構方式（有哪些類型的項目，絕不包含其中的內容）。你只需補上你的操作步驟與聽到的內容，然後送出即可。無需安裝任何工具，只需要一個免費的 GitHub 帳號。
+
+修正你目前所在的項目
+
+當你停留在朗讀不佳的按鈕或文字行上時：
+
+- 使用 VoiceOver（旁白）按鍵時，按下 VO-斜線。
+- 使用任何鍵盤風格時，在「協助改進這個應用程式」中選擇修正我目前所在的項目，或開啟「此應用程式」，選擇「變更目前所在項目」。
+
+畫面會開啟一份簡短清單：
+
+- 為此項目標記名稱：輸入一個名稱，之後 TurnOver 就會用這個名稱稱呼它。
+- 為此項目指派按鍵：按下一個按鍵，以後該按鍵就會用來按下、聚焦或朗讀此項目。
+- 內容變更時朗讀：適用於變更時不會主動發聲的狀態列或計數器。
+- 不要朗讀此項目：適用於不斷發出干擾提示的項目。
+- 還原上一次變更與我為此應用程式所做的變更：用於移除先前的設定。
+
+每項變更都會立即生效，並儲存在你的 Mac 上供該應用程式使用。
+
+分享你的修正
+
+在同一份清單中，選擇在 GitHub 上分享我的變更。TurnOver 會複製你的變更並開啟一份簡短表單。請在指定位置貼上內容，仔細閱讀確認其中不含任何私密資訊，然後送出。如果專案採納了這些變更，它們就會收錄在下一個 TurnOver 版本中，讓所有使用該應用程式的人受惠。
+
+將我的變更儲存為檔案則會在你的桌面上建立一個 zip 壓縮檔，方便你直接傳送給他人。
+
+用你的 AI 打造修正
+
+有些應用程式需要的並不只是標籤或快捷鍵：例如按下 Return 後應該朗讀什麼，或如何在一個不回報任何資訊的列表中移動。這就需要該應用程式的模組，也就是專為該應用程式撰寫的一小段程式碼。你自己的 AI 助理可以一步步與你合作撰寫，由你決定它應該如何朗讀。
+
+選擇使用 Claude Code 建置（或 Codex、Gemini CLI，如果你有安裝的話）。你的助理開啟時會附帶該應用程式的說明以及 TurnOver 給 AI 貢獻者的簡報，它會詢問你遇到了什麼問題，並在送出任何內容前先向你確認。你需要 Apple 免費提供、用來建置應用程式的工具 Xcode（檔案較大），以及一個免費的 GitHub 帳號；你的助理會協助你完成設定。
+
+在測試你的修正時，它會以 TurnOver Developer 的名稱安裝在原本的 TurnOver 旁邊。TurnOver 選單接著會提供切換至你的開發者版本與切換至已發佈的 TurnOver，讓你可以自由來回切換。Command Control 句號 會啟動或停止你最後使用的那一個版本。
+
+自行建置會開啟相同的應用程式說明，以及撰寫模組的指南。
+
+申請支援應用程式
+
+如果某個應用程式使用 VoiceOver 時難以操作，而 TurnOver 尚未支援它，請在該應用程式中按下 Command Control 逗號，然後按 W。瀏覽器會開啟申請支援應用程式表單，並自動填入應用程式名稱。請說明使用 VoiceOver 時遇到哪些困難，然後送出表單。如果已經有人提出相同申請，維護者會將你的回饋併入該筆請求。你也可以先到 GitHub 搜尋現有申請，若已有人提出，可以點一個讚。點讚數能讓我們知道哪些應用程式對最多人來說最重要。
+
+每份申請都會從三個面向評估：該應用程式在 VoiceOver 下是否難以使用、TurnOver 能否利用應用程式提供的資訊做得更好，以及它是否夠常用以維持後續維護。並非每個應用程式都會被納入，而你隨時都可以依照上述方式自行為它建立模組。
+
+申請基礎元件
+
+有時候，某個應用程式會需要 TurnOver 本身提供全新的功能支援。選擇申請基礎元件，系統會開啟一份已預先填好的簡短表單。你只需說明該應用程式需要什麼功能，不需要知道該如何實作。
+
+安全性保障
+
+修正檔是資料，不是程式碼：TurnOver 在載入每一份修正時都會進行檢查，修正檔無法連線至網際網路、讀取其他應用程式，或變更你的設定。應用程式模組在被採納前都會經過專案團隊審查，且未經審查不會修改 TurnOver 核心中的任何程式碼。除非你自行貼上，否則你分享的內容絕不會包含你閱讀或輸入的文字，因此送出前請務必先檢閱內容。
+
+謝謝你。

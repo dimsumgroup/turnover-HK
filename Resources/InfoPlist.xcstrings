@@ -16,6 +16,12 @@
             "state" : "translated",
             "value" : "TurnOver просит VoiceOver произнести несколько слов там, где VoiceOver читает, запрашивает у Microsoft Word номер страницы и строки, а у Keynote — слова слайда, который показывается во время презентации."
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TurnOver 會請 VoiceOver 在其朗讀位置唸出幾個字，向 Microsoft Word 取得頁碼與行號，並在簡報播放時向 Keynote 取得目前投影片的文字內容。"
+          }
         }
       }
     },
@@ -33,6 +39,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Пока TurnOver читает, он приглушает звук VoiceOver, чтобы они никогда не говорили одновременно. Ничего не записывается, не сохраняется и не отправляется."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TurnOver 朗讀時會保持 VoiceOver 靜音，避免兩者同時發聲。不會錄製、儲存或傳送任何內容。"
           }
         }
       }
@@ -52,6 +64,12 @@
             "state" : "translated",
             "value" : "TurnOver подключается к вашему Bluetooth-дисплею Брайля так же, как VoiceOver."
           }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TurnOver 會像 VoiceOver 一樣連接您的藍牙點字顯示器。"
+          }
         }
       }
     },
@@ -69,6 +87,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "TurnOver перехватывает клавиши VoiceOver в приложениях, которые читает, чтобы читать и перемещаться за вас."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TurnOver 會在它負責朗讀的應用程式中監聽 VoiceOver 按鍵，以便為您朗讀及操作介面。"
           }
         }
       }
