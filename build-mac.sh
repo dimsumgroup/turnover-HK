@@ -43,7 +43,7 @@ while [ $# -gt 0 ]; do
       exit 0
       ;;
     *)
-      echo "build-mac.sh: 不支援的選項：$1（使用 --help 查看說明）" >&2
+      echo "build-mac.sh: 不支援的選項：${1}（使用 --help 查看說明）" >&2
       exit 2
       ;;
   esac
@@ -57,21 +57,21 @@ fi
 
 export TURNOVER_BUILD="${TURNOVER_BUILD:-$HOME/Library/Developer/TurnOver/build}"
 export TURNOVER_IDENTITY="${TURNOVER_IDENTITY:--}"
-export TURNOVER_DEVELOPER="$DEVELOPER"
+export TURNOVER_DEVELOPER="${DEVELOPER}"
 export TURNOVER_DISABLE_UPDATES=1
-[ "$UNIVERSAL" = 1 ] && export TURNOVER_UNIVERSAL=1
-[ "$STRIP" = 1 ] && export TURNOVER_STRIP=1
-[ "$SKIP_TESTS" = 1 ] && export TURNOVER_SKIP_TESTS=1
+if [ "${UNIVERSAL}" = 1 ]; then export TURNOVER_UNIVERSAL=1; fi
+if [ "${STRIP}" = 1 ]; then export TURNOVER_STRIP=1; fi
+if [ "${SKIP_TESTS}" = 1 ]; then export TURNOVER_SKIP_TESTS=1; fi
 
 APPNAME="TurnOver"
-[ "$DEVELOPER" = 1 ] && APPNAME="TurnOver Developer"
-APP="$TURNOVER_BUILD/$APPNAME.app"
+if [ "${DEVELOPER}" = 1 ]; then APPNAME="TurnOver Developer"; fi
+APP="${TURNOVER_BUILD}/${APPNAME}.app"
 
-echo "==> 開始編譯 $APPNAME（universal=$UNIVERSAL, strip=$STRIP, skip_tests=$SKIP_TESTS）"
+echo "==> 開始編譯 ${APPNAME}（universal=${UNIVERSAL}, strip=${STRIP}, skip_tests=${SKIP_TESTS}）"
 ./build.sh --no-install
 
-if [ ! -d "$APP" ]; then
-  echo "錯誤：找不到編譯完成的應用程式：$APP" >&2
+if [ ! -d "${APP}" ]; then
+  echo "錯誤：找不到編譯完成的應用程式：${APP}" >&2
   exit 1
 fi
 
@@ -136,7 +136,7 @@ echo "==> 編譯與打包完成！"
 ls -lh "$ZIP_PATH" "$DMG_PATH" "$CHECKSUM_PATH"
 echo ""
 echo "安裝說明："
-echo "  1. 開啟 $(basename "$DMG_PATH") 並將「$APPNAME.app」拖曳至「應用程式 (Applications)」資料夾。"
+echo "  1. 開啟 $(basename "${DMG_PATH}") 並將「${APPNAME}.app」拖曳至「應用程式 (Applications)」資料夾。"
 echo "  2. 如為臨時簽署（ad-hoc）版本，首次開啟前請在終端機執行："
-echo "     xattr -cr \"/Applications/$APPNAME.app\""
-echo "  3. 開啟 $APPNAME 並依歡迎畫面授予「輔助使用」與「輸入監控」權限。"
+echo "     xattr -cr \"/Applications/${APPNAME}.app\""
+echo "  3. 開啟 ${APPNAME} 並依歡迎畫面授予「輔助使用」與「輸入監控」權限。"
